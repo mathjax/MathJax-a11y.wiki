@@ -34,8 +34,8 @@ Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/w
 | VoiceOver | Chrome | OSX | no bugs |
 | VoiceOver | Firefox | OSX | no voicing |
 | Window Eyes | Firefox | Win10 | voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win10 | voices dashes (plus-or-minus) |
-| Window Eyes | MS Edge | Win10 | voices dashes (plus-or-minus) |
+| Window Eyes | Chrome | Win10 | no bugs  |
+| Window Eyes | MS Edge | Win10 | no bugs |
 | Window Eyes | Firefox | Win8.1 | no voicing |
 | Window Eyes | Chrome | Win8.1 | no voicing |
 | Window Eyes | IE 11 | Win8.1 | voicing (see notes on IE) |
