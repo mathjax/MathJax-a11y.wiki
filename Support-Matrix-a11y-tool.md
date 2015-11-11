@@ -3,9 +3,9 @@ This table summarizes the results from testing and user reports.
 The focus lies of this page on the interaction with screenreaders since the a11y tool works well on its own.
 
 * The a11y tool is used as follows
-  * the rendering needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
-  * start: press <kbd>shift+space</kbd> to start the tool; the rendering should be highlighted and ideally AT will voice the complete speech string.
-  * exploration: use the arrow keys. <kbd>Up/down</kbd> to switch between layers, <kbd>left/right</kbd> to navigate an individual layer
+  * an equation needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
+  * start: press <kbd>shift+space</kbd> to start the tool; this should result in the equation being highlighted and AT voicing the full speech string.
+  * exploration: use the arrow keys. <kbd>Up/down</kbd> to change subexpression level, <kbd>left/right</kbd> to navigate an individual level.
   * stop: press <kbd>esc</kbd> to stop the a11y tool.
 * Special screenreader modes
   * Since the a11y tool has to provide its own navigation, users have to leave special modes provided by the screenreader, e.g.,
