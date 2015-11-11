@@ -27,5 +27,6 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | ------------- | ----------- | ------| ------|
 | ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region text. |
 | VoiceOver | Safari | OSX | serious highlighting issues, partially hiding the equation even after leaving |
-| NVDA | Firefox | WinXP--Win10 | initial speech string is missed |
+| NVDA | Firefox | WinXP--Win10 | initial speech string is not voiced |
+| NVDA | Chrome | WinXP--Win10 | initial speech string is not voiced, sometimes first node of a layer is  not voiced|
 | NVDA | MS EDGE | Win10 | no voicing |
