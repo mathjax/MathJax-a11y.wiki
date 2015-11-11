@@ -11,27 +11,33 @@ The focus lies of this page on the interaction with screenreaders since the a11y
   * Since the a11y tool has to provide its own navigation, users have to leave special modes provided by the screenreader, e.g.,
     * NVDA: Browse/Focus Mode is switched via NVDAkey+space 
     * Window Eyes Browse Mode is switched via ctrl+shift+a
-    * JAWS Virtual PC Cursor is switched via INS+z
+    * JAWS Virtual PC Cursor is switched via JAWS+z (default: INS)
     * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
     * ChromeVox: no extra switching necessary
+    * Orca: ORCA+A (default: INS)
 
 ### Results.
 
 * IE
   * the a11y tool does not yet support IE due to lack of xpath support in IE; the speech is garbled but we record the interaction anyway.
 * Mobile
-  * we do not yet support mobile browsers / touchscreen interfaces.
+  * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
+* Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
 
 
 | Screenreader  |     Browser |   OS  | Bugs  |
 | ------------- | ----------- | ------| ------|
 | ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region text. |
-| VoiceOver | Safari | OSX | highlighting issues with SVG output, elements become invisible after moving away from them; applies to WebKit in general |
+| VoiceOver | Safari | OSX | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
 | VoiceOver | Chrome | OSX | no bugs |
 | VoiceOver | Firefox | OSX | no voicing |
-| JAWS | Firefox |  WinXP--Win10 | artefacts precede speech output (page title :-( or jsut "blank")|
-| JAWS | Chrome |  WinXP--Win10 | artefacts precede speech output (page title :-( or jsut "blank")|
+| Window Eyes | Firefox | Win10 | no bugs |
+| Window Eyes | Chrome | Win10 | no bugs |
+| Window Eyes | MS Edge | Win10 | no bugs |
+| JAWS | Firefox |  WinXP--Win10 | artefacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | Chrome |  WinXP--Win10 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Microsoft Edge |  Win10 | no voicing|
-| NVDA | Firefox | WinXP--Win10 | initial speech string is not voiced |
-| NVDA | Chrome | WinXP--Win10 | initial speech string is not voiced, sometimes first node of a layer is  not voiced|
+| NVDA | Firefox | WinXP--Win10 | initial full speech string is not voiced |
+| NVDA | Chrome | WinXP--Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS EDGE | Win10 | no voicing |
+| orca | Firefox | Ubuntu 15.10 | 
