@@ -58,5 +58,4 @@ Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/w
 ### Other plans
 
 * Build vagrant files to provision modern.ie VMs with screenreaders
-  * collect direct links:
-    * http://getwindoweyes.com/demo/we92eval.exe
+  * Probably near impossible to do the way installations work on Windows.
