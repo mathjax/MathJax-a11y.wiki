@@ -42,5 +42,5 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | NVDA | MS EDGE | Win10 | no voicing |
 | Orca | Firefox | Ubuntu 15.10 | initial full speech string is not voiced |
 | Orca | Web (Gnome browser) | Ubuntu 15.10 | no focus mode(?), walking works but no voicing not at all|
-| Orca | Chrome | Ubuntu 15.10 | does not seem supported at all|
+| Orca | Chrome/Chromium | Ubuntu 15.10 | does not seem supported by Orca|
  
