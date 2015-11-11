@@ -40,4 +40,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | NVDA | Firefox | WinXP--Win10 | initial full speech string is not voiced |
 | NVDA | Chrome | WinXP--Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS EDGE | Win10 | no voicing |
-| orca | Firefox | Ubuntu 15.10 | 
+| Orca | Firefox | Ubuntu 15.10 | initial full speech string is not voiced |
+| Orca | Web (Gnome browser) | Ubuntu 15.10 | no focus mode(?), walking works but no voicing not at all|
+| Orca | Chrome | Ubuntu 15.10 | does not seem supported at all|
+ 
