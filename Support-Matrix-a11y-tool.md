@@ -1,11 +1,7 @@
 This table summarizes the results from testing and user reports.
 
-The focus lies on the interaction with screenreaders since the a11y tool works well on its own.
+The focus lies of this page on the interaction with screenreaders since the a11y tool works well on its own.
 
-* IE
-  * the a11y tool does not yet support IE due to lack of xpath support in IE; the speech is garbled but we record the interaction anyway.
-* Mobile
-  * we do not yet support mobile browsers 
 * The a11y tool is used as follows
   * the rendering needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
   * start: press <kbd>shift+space</kbd> to start the tool; the rendering should be highlighted and ideally AT will voice the complete speech string.
@@ -20,6 +16,12 @@ The focus lies on the interaction with screenreaders since the a11y tool works w
     * ChromeVox: no extra switching necessary
 
 ### Results.
+
+* IE
+  * the a11y tool does not yet support IE due to lack of xpath support in IE; the speech is garbled but we record the interaction anyway.
+* Mobile
+  * we do not yet support mobile browsers / touchscreen interfaces.
+
 
 | Screenreader  |     Browser |   OS  | Bugs  |
 | ------------- | ----------- | ------| ------|
