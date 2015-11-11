@@ -34,7 +34,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | Window Eyes | Firefox | Win10 | voices dashes (plus-or-minus) |
 | Window Eyes | Chrome | Win10 | voices dashes (plus-or-minus) |
 | Window Eyes | MS Edge | Win10 | voices dashes (plus-or-minus) |
-| JAWS | Firefox |  WinXP--Win10 | artefacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  WinXP, Win7, Win10 | artefacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  WinXP--Win10 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Microsoft Edge |  Win10 | no voicing|
 | NVDA | Firefox | WinXP--Win10 | initial full speech string is not voiced |
@@ -44,3 +44,9 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | Orca | Web (Gnome browser) | Ubuntu 15.10 | no focus mode(?), walking works but no voicing not at all|
 | Orca | Chrome/Chromium | Ubuntu 15.10 | does not seem supported by Orca|
  
+
+### Other plans
+
+* Build vagrant files to provision modern.ie VMs with screenreaders
+  * collect direct links:
+    * http://getwindoweyes.com/demo/we92eval.exe
