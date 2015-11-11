@@ -41,7 +41,8 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | JAWS | Chrome |  WinXP, Win7, Win8.1, Win10 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | no voicing|
 | JAWS | IE11 |  Win8.1 | see notes on IE; artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | Chrome |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | FF |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | Chrome |  Win8.1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | NVDA | Firefox | WinXP, Win7, Win8.1, Win10 | initial full speech string is not voiced |
 | NVDA | Chrome | WinXP, Win7, Win8.1, Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | no voicing |
