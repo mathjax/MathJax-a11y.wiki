@@ -26,7 +26,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | Screenreader  |     Browser |   OS  | Bugs  |
 | ------------- | ----------- | ------| ------|
 | ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region text. |
-| VoiceOver | Safari | OSX | serious highlighting issues, partially hiding the equation even after leaving; this applies to other WebKit browsers as well |
+| VoiceOver | Safari | OSX | highlighting issues with SVG output, elements become invisible after moving away from them; applies to WebKit in general |
 | VoiceOver | Chrome | OSX | no bugs |
 | VoiceOver | Firefox | OSX | no voicing |
 | JAWS | Firefox |  WinXP--Win10 | artefacts precede speech output (page title :-( or jsut "blank")|
