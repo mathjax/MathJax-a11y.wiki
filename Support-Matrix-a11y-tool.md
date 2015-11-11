@@ -27,7 +27,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 
 | Screenreader  |     Browser |   OS  | Bugs  |
 | ------------- | ----------- | ------| ------|
-| ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region text. |
+| ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
 | VoiceOver | Safari | OSX | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
 | VoiceOver | Chrome | OSX | no bugs |
 | VoiceOver | Firefox | OSX | no voicing |
