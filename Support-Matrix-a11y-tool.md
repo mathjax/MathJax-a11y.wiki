@@ -37,6 +37,8 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | Window Eyes | Firefox | Win8.1 | no voicing |
 | Window Eyes | Chrome | Win8.1 | no voicing |
 | Window Eyes | IE 11 | Win8.1 | voicing (see notes on IE) |
+| Window Eyes | Firefox | Win7 | voices dashes (plus-or-minus) |
+| Window Eyes | Chrome | Win7 | no bugs |
 | JAWS | Firefox |  WinXP, Win7, Win10 | artefacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  WinXP, Win7, Win10 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | no voicing|
