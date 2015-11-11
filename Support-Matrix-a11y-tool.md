@@ -12,7 +12,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
     * NVDA: Browse/Focus Mode is switched via NVDAkey+space 
     * Window Eyes Browse Mode is switched via ctrl+shift+a
     * JAWS Virtual PC Cursor is switched via INS+z
-    * VoiceOver: shift+ctrl+cmd (for navigation; shift+space will start as usual)
+    * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
     * ChromeVox: no extra switching necessary
 
 ### Results.
@@ -26,7 +26,12 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 | Screenreader  |     Browser |   OS  | Bugs  |
 | ------------- | ----------- | ------| ------|
 | ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region text. |
-| VoiceOver | Safari | OSX | serious highlighting issues, partially hiding the equation even after leaving |
+| VoiceOver | Safari | OSX | serious highlighting issues, partially hiding the equation even after leaving; this applies to other WebKit browsers as well |
+| VoiceOver | Chrome | OSX | no bugs |
+| VoiceOver | Firefox | OSX | no voicing |
+| JAWS | Firefox |  WinXP--Win10 | artefacts precede speech output (page title :-( or jsut "blank")|
+| JAWS | Chrome |  WinXP--Win10 | artefacts precede speech output (page title :-( or jsut "blank")|
+| JAWS | Microsoft Edge |  Win10 | no voicing|
 | NVDA | Firefox | WinXP--Win10 | initial speech string is not voiced |
 | NVDA | Chrome | WinXP--Win10 | initial speech string is not voiced, sometimes first node of a layer is  not voiced|
 | NVDA | MS EDGE | Win10 | no voicing |
