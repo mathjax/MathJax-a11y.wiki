@@ -42,7 +42,8 @@ Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/w
 | Window Eyes | Firefox | Win7 | voices dashes (plus-or-minus) |
 | Window Eyes | Chrome | Win7 | no bugs |
 | JAWS | Firefox |  WinXP, Win7, Win10 | artefacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP, Win7, Win10 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP, Win7 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win10 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | no voicing|
 | JAWS | IE11 |  Win8.1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | FF |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
