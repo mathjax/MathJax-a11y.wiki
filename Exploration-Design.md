@@ -8,6 +8,7 @@ Some discussion points:
   - A combined config for the different highlighting modes: flame, hover, explore. 
   - A colour picker for the selection of high contrast colours.
   - Change in foreground and background?
+DONE
 * Magnification could be goal directed. 
   - During exploration only the actual elements that are read are magnified.
   - Could we combine this with the current lens?
