@@ -21,7 +21,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/
 
 * IE
-  * the a11y tool does not yet support IE due to lack of xpath support in IE; the speech is garbled but we record the interaction anyway.
+  * the a11y tool does not (yet?) support IE<10.
 * Mobile
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
