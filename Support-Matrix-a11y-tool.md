@@ -51,11 +51,17 @@ Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/w
 | JAWS | IE11 |  Win8.1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | FF |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Chrome |  Win8.1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
-| NVDA | Firefox | WinXP, Win7, Win8.1, Win10 | initial full speech string is not voiced |
-| NVDA | Chrome | WinXP, Win7, Win8.1, Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Firefox | WinXP | initial full speech string is not voiced |
+| NVDA | Firefox | Win7 | initial full speech string is not voiced |
+| NVDA | Firefox | Win8.1 | initial full speech string is not voiced |
+| NVDA | Firefox | Win10 | initial full speech string is not voiced |
+| NVDA | Chrome | WinXP | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win7 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win8.1 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | no voicing |
 | Orca | Firefox | Ubuntu 15.10 | initial full speech string is not voiced |
-| Orca | Web (Gnome browser) | Ubuntu 15.10 | no focus mode(?), walking works but no voicing not at all|
+| Orca | Web (Gnome browser) | Ubuntu 15.10 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
 | Orca | Chrome/Chromium | Ubuntu 15.10 | does not seem supported by Orca|
  
 
