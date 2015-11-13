@@ -21,7 +21,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/
 
 * IE
-  * the a11y tool does not (yet?) support IE<10.
+  * currently, the a11y tool  does not support IE<10.
 * Mobile
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
@@ -49,6 +49,7 @@ Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/w
 | JAWS | Chrome |  Win10 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | no voicing|
 | JAWS | IE11 |  Win8.1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE10 |  Win7 | reads "blank" on each exploration |
 | JAWS | FF |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Chrome |  Win8.1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | NVDA | Firefox | WinXP | initial full speech string is not voiced |
