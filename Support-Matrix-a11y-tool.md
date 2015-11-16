@@ -61,6 +61,8 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 | NVDA | Chrome | Win8.1 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | no voicing |
+| NVDA | IE11 | Win8.1 | no voicing |
+| NVDA | IE10 | Win7 | initial speech string is not voiced |
 | Orca | Firefox | Ubuntu 15.10 | initial full speech string is not voiced |
 | Orca | Web (Gnome browser) | Ubuntu 15.10 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
 | Orca | Chrome/Chromium | Ubuntu 15.10 | does not seem supported by Orca|
