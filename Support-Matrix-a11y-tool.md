@@ -18,7 +18,7 @@ The focus lies of this page on the interaction with screenreaders since the a11y
 
 ### Results.
 
-Using the fixed demo at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/
+For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/
 
 * IE
   * currently, the a11y tool  does not support IE<10.
