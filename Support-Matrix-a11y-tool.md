@@ -71,4 +71,8 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 ### Other plans
 
 * Build vagrant files to provision modern.ie VMs with screenreaders
-  * Probably near impossible to do the way installations work on Windows.
+  * modernie now has vagrant-ready VMs
+  * provisioning via powershell scripts is possible but needs to be figured out
+  * nvda, jaws, window eyees have silent install options.
+  * chocolatey (mentioned in provisioning windows vagrant boxes) has nvda and jaws packages
+  
