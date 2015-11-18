@@ -54,10 +54,12 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 | Window Eyes | Chrome | Win7 | no bugs |
 | JAWS | Firefox |  WinXP | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win7 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS 13 | Firefox |  Win7 | no voicing |
 | JAWS | Firefox |  Win10 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  WinXP | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win7 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | voices dashes (plus-or-minus)|
+| JAWS 13 | Chrome |  Win7 | voices dashes (plus-or-minus) |
 | JAWS | MS Edge |  Win10 | no voicing|
 | JAWS | IE11 |  Win8.1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | IE10 |  Win7 | reads "blank" on each exploration |
