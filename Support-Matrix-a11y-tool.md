@@ -39,7 +39,7 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 | NVDA | Chrome | Win8.1 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | no voicing |
-| NVDA | IE11 | Win8.1 | no voicing |
+| NVDA | IE11 | Win8.1 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
 | VoiceOver | Chrome | OSX | no bugs |
