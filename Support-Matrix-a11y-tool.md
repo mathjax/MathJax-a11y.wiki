@@ -27,47 +27,47 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 * Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
 
 
-| Screenreader  |     Browser |   OS  | Bugs  |
-| ------------- | ----------- | ------| ------|
-| ChromeVox    | Chrome | any | if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
-| NVDA | Firefox | WinXP | initial full speech string is not voiced |
-| NVDA | Firefox | Win7 | initial full speech string is not voiced |
-| NVDA | Firefox | Win8.1 | initial full speech string is not voiced |
-| NVDA | Firefox | Win10 | initial full speech string is not voiced |
-| NVDA | Chrome | WinXP | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win7 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win8.1 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win10 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | MS Edge | Win10 | no voicing |
-| NVDA | IE11 | Win8.1 | initial speech string is not voiced |
-| NVDA | IE10 | Win7 | initial speech string is not voiced |
-| VoiceOver | Safari | OSX | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
-| VoiceOver | Chrome | OSX | no bugs |
-| VoiceOver | Firefox | OSX | no voicing |
-| Window Eyes | Firefox | Win10 | voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win10 | no bugs  |
-| Window Eyes | MS Edge | Win10 | no bugs |
-| Window Eyes | Firefox | Win8.1 | no voicing |
-| Window Eyes | Chrome | Win8.1 | no voicing |
-| Window Eyes | IE 11 | Win8.1 | voices dashes (plus-or-minus) |
-| Window Eyes | Firefox | Win7 | voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win7 | no bugs |
-| JAWS | Firefox |  WinXP | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win7 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win10 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win10 | voices dashes (plus-or-minus)|
-| JAWS | MS Edge |  Win10 | no voicing|
-| JAWS | IE11 |  Win8.1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | IE10 |  Win7 | reads "blank" on each exploration |
-| JAWS | FF |  Win8.1 | reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | Chrome |  Win8.1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS 13 | Chrome |  Win7 | voices dashes (plus-or-minus) |
-| JAWS 13 | Firefox |  Win7 | no voicing |
-| Orca | Firefox | Ubuntu 15.10 | initial full speech string is not voiced |
-| Orca | Web (Gnome browser) | Ubuntu 15.10 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
-| Orca | Chrome/Chromium | Ubuntu 15.10 | does not seem supported by Orca|
+| Screenreader  | Browser |   OS  | Usable? | Bugs |
+| ------------- | ------- | ----- | ------- | ---- |
+| ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
+| NVDA | Firefox | WinXP | +1 |initial full speech string is not voiced |
+| NVDA | Firefox | Win7 | +1 |initial full speech string is not voiced |
+| NVDA | Firefox | Win8.1 | +1 |initial full speech string is not voiced |
+| NVDA | Firefox | Win10 | +1 |initial full speech string is not voiced |
+| NVDA | Chrome | WinXP | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win7 | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | MS Edge | Win10 | -1 | no voicing |
+| NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
+| NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
+| VoiceOver | Safari | OSX | +1 | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
+| VoiceOver | Chrome | OSX | +1 | no bugs |
+| VoiceOver | Firefox | OSX | -1 | no voicing |
+| Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
+| Window Eyes | Chrome | Win10 | +1 | no bugs  |
+| Window Eyes | MS Edge | Win10 | +1 | no bugs |
+| Window Eyes | Firefox | Win8.1 | -1 | no voicing |
+| Window Eyes | Chrome | Win8.1 | -1 | no voicing |
+| Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes | Firefox | Win7 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes | Chrome | Win7 | +1 | no bugs |
+| JAWS | Firefox |  WinXP | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win7 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win10 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP | +1 | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win7 | +1 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
+| JAWS | MS Edge |  Win10 | -1 | no voicing|
+| JAWS | IE11 |  Win8.1 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE10 |  Win7 | -1 | reads "blank" on each exploration |
+| JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
+| JAWS 13 | Firefox |  Win7 | -1 | no voicing |
+| Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
+| Orca | Web (Gnome browser) | Ubuntu 15.10 | -1 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
+| Orca | Chrome/Chromium | Ubuntu 15.10 | -1 | does not seem supported by Orca|
  
 
 ### Other plans
