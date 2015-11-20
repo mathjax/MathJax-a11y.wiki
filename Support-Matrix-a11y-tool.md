@@ -66,8 +66,8 @@ For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walk
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | -1 | no voicing |
 | Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
-| Orca | Web (Gnome browser) | Ubuntu 15.10 | -1 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
-| Orca | Chrome/Chromium | Ubuntu 15.10 | -1 | does not seem supported by Orca|
+| Orca | Web | Ubuntu 15.10 | -1 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
+| Orca | Chrome(ium) | Ubuntu 15.10 | -1 | does not seem supported by Orca|
  
 
 ### Other plans
