@@ -1,6 +1,8 @@
+For background on the larger project, see https://github.com/mathjax/MathJax/wiki/Semantic-Enrichment-project.
+
 ## Demo 
 
-A demo is avilable at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
+A demo is available at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
 
 ## Videos
 
