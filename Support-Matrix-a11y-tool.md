@@ -17,7 +17,7 @@ The videos can be found at https://www.youtube.com/playlist?list=PL1ATLkPgTEBoIB
   * stop: press <kbd>esc</kbd> to stop the a11y tool.
 * Special screenreader modes
   * Since the a11y tool has to provide its own navigation, users have to leave special modes provided by the screenreader, e.g.,
-    * NVDA: Browse/Focus Mode is switched via NVDAkey+space. If MathJax's SVG output is used, NVDA might switch to Focus Mode automatically (in particular on older Windows Versions).
+    * NVDA: Browse/Focus Mode is switched via NVDAkey+space (default: INS). If MathJax's SVG output is used, NVDA might switch to Focus Mode automatically (in particular on older Windows Versions).
     * Window Eyes Browse Mode is switched via ctrl+shift+a
     * JAWS Virtual PC Cursor is switched via JAWS+z (default: INS)
     * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
