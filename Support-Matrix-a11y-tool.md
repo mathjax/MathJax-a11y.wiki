@@ -42,7 +42,7 @@ Some notes on current bugs:
 * Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
   * We will implement an indicator to inform the user that the tool is present.
 * We are planning to implement an indicator to indicate when hitting an "edge" (the "horizontal" end of a level)
-
+* Usability summary: +1 minor bugs, 0 significant bugs, -1 not usable.
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
 | ------------- | ------- | ----- | ------- | ---- |
