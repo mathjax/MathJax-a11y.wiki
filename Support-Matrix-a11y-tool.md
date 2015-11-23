@@ -1,6 +1,14 @@
-This table summarizes the results from testing and user reports.
+The table below summarizes the results from testing and user reports.
 
 The focus lies of this page on the interaction with screenreaders since the a11y tool works well on its own.
+
+## Videos
+
+We have been creating short videos to demonstrate how the accessibility tool works on various combinations of browsers, operating system, and screenreaders. 
+
+The videos can be found at https://www.youtube.com/playlist?list=PL1ATLkPgTEBoIBkY6Ee9rdgAJaJtISOE8.
+
+## Using the accessibility tool
 
 * The a11y tool is used as follows
   * an equation needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
