@@ -1,6 +1,6 @@
-The table below summarizes the results from testing and user reports.
+## Demo 
 
-The focus lies of this page on the interaction with screenreaders since the a11y tool works well on its own.
+A demo is avilable at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
 
 ## Videos
 
@@ -10,29 +10,36 @@ The videos can be found at https://www.youtube.com/playlist?list=PL1ATLkPgTEBoIB
 
 ## Using the accessibility tool
 
-* The a11y tool is used as follows
-  * an equation needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
-  * start: press <kbd>shift+space</kbd> to start the tool; this should result in the equation being highlighted and AT voicing the full speech string.
-  * exploration: use the arrow keys. <kbd>Up/down</kbd> to change subexpression level, <kbd>left/right</kbd> to navigate an individual level.
-  * stop: press <kbd>esc</kbd> to stop the a11y tool.
-* Special screenreader modes
-  * Since the a11y tool has to provide its own navigation, users have to leave special modes provided by the screenreader, e.g.,
-    * NVDA: Browse/Focus Mode is switched via NVDAkey+space (default: INS). If MathJax's SVG output is used, NVDA might switch to Focus Mode automatically (in particular on older Windows Versions).
-    * Window Eyes Browse Mode is switched via ctrl+shift+a
-    * JAWS Virtual PC Cursor is switched via JAWS+z (default: INS)
-    * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
-    * ChromeVox: no extra switching necessary
-    * Orca: ORCA+A (default: INS)
+The a11y tool is used as follows
+
+* an equation needs to be in the focus, e.g., by tabbing to it (MathJax puts its output in the tab order starting with v2.6)
+* start: press <kbd>shift+space</kbd> to start the tool; this should result in the equation being highlighted and AT voicing the full speech string.
+* exploration: use the arrow keys. <kbd>Up/down</kbd> to change subexpression level, <kbd>left/right</kbd> to navigate an individual level.
+* stop: press <kbd>esc</kbd> to stop the a11y tool.
+
+Special screenreader modes
+
+* Since the a11y tool has to provide its own navigation, users have to leave special modes provided by the screenreader, e.g.,
+  * NVDA: Browse/Focus Mode is switched via NVDAkey+space (default: INS). If MathJax's SVG output is used, NVDA might switch to Focus Mode automatically (in particular on older Windows Versions).
+  * Window Eyes Browse Mode is switched via ctrl+shift+a
+  * JAWS Virtual PC Cursor is switched via JAWS+z (default: INS)
+  * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
+  * ChromeVox: no extra switching necessary
+  * Orca: ORCA+A (default: INS)
 
 ### Results.
 
-For a quick demo see https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/
+The table below summarizes the results from testing and user reports.
+
+Some notes on current bugs:
 
 * IE
   * currently, the a11y tool  does not support IE<10.
 * Mobile
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * Browser have trouble announcing role=math. This makes it hard for users to detect if there's even a chance the a11y tool is present. 
+  * We will implement an indicator to inform the user that the tool is present.
+* We are planning to implement an indicator to indicate when hitting an "edge" (the "horizontal" end of a level)
 
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
