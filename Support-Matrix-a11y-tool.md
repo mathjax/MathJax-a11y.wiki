@@ -55,7 +55,7 @@ Some notes on current bugs:
 | NVDA | Chrome | Win7 | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | MS Edge | Win10 | -1 | no voicing |
+| NVDA | MS Edge | Win10 | -1 | no voicing [not supported by NVDA] |
 | NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
@@ -75,7 +75,7 @@ Some notes on current bugs:
 | JAWS | Chrome |  WinXP | +1 | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win7 | +1 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
-| JAWS | MS Edge |  Win10 | -1 | no voicing|
+| JAWS | MS Edge |  Win10 | -1 | no voicing [not supported by JAWS]|
 | JAWS | IE11 |  Win8.1 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | IE10 |  Win7 | -1 | reads "blank" on each exploration |
 | JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
@@ -83,8 +83,8 @@ Some notes on current bugs:
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | -1 | no voicing |
 | Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
-| Orca | Web | Ubuntu 15.10 | -1 | only partially supported by Orca? no focus mode(?), walking works but no voicing|
-| Orca | Chrome(ium) | Ubuntu 15.10 | -1 | does not seem supported by Orca|
+| Orca | Web | Ubuntu 15.10 | -1 | no voicing [unclear if supported by Orca, e.g., no focus mode but walking works] |
+| Orca | Chrome(ium) | Ubuntu 15.10 | -1 | [unclear if supported by Orca, e.g., no focus mode, not even walking works] |
  
 
 ### Other plans
