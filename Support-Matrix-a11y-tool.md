@@ -58,7 +58,7 @@ Some notes on current bugs:
 | NVDA | MS Edge | Win10 | -1 | no voicing [not supported by NVDA] |
 | NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
-| VoiceOver | Safari | OSX | +1 | SVG highlighting issues, https://github.com/zorkow/speech-rule-engine/issues/24 |
+| VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | -1 | no voicing |
 | Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
