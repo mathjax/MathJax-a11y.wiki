@@ -69,6 +69,7 @@ Some notes on current bugs:
 | Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win7 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Chrome | Win7 | +1 | no bugs |
+| Window Eyes | IE 10 | Win7 | +1 | no bugs |
 | JAWS | Firefox |  WinXP | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win7 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win10 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
