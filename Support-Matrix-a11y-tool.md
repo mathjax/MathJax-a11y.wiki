@@ -55,7 +55,7 @@ Some notes on current bugs:
 | NVDA | Chrome | Win7 | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | MS Edge | Win10 | -1 | no voicing [not supported by NVDA] |
+| NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
 | NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
@@ -84,7 +84,7 @@ Some notes on current bugs:
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | -1 | no voicing |
 | Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
-| Orca | Web | Ubuntu 15.10 | -1 | no voicing [unclear if supported by Orca, e.g., no focus mode but walking works] |
+| Orca | Web | Ubuntu 15.10 | -1 | no voicing [unclear if aria live regions are supported by Orca, e.g., no focus mode but walking works] |
 | Orca | Chrome(ium) | Ubuntu 15.10 | -1 | [unclear if supported by Orca, e.g., no focus mode, not even walking works] |
  
 
