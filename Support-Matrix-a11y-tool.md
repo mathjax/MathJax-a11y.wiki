@@ -82,7 +82,7 @@ Some notes on current bugs:
 | JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
-| JAWS 13 | Firefox |  Win7 | -1 | no voicing |
+| JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
 | Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
 | Orca | Web | Ubuntu 15.10 | -1 | no voicing [unclear if aria live regions are supported by Orca, e.g., no focus mode but walking works] |
 | Orca | Chrome(ium) | Ubuntu 15.10 | -1 | [unclear if supported by Orca, e.g., no focus mode, not even walking works] |
