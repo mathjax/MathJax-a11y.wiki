@@ -56,6 +56,7 @@ Some notes on current bugs:
 | NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
+| NVDA | IE11 | Win10 | +1 | initial speech string is not voiced |
 | NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
@@ -66,6 +67,7 @@ Some notes on current bugs:
 | Window Eyes | MS Edge | Win10 | +1 | no bugs |
 | Window Eyes | Firefox | Win8.1 | -1 | no voicing |
 | Window Eyes | Chrome | Win8.1 | -1 | no voicing |
+| Window Eyes | IE 11 | Win10 | -1 | no voicing |
 | Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win7 | +1 | no voicing |
 | Window Eyes | Chrome | Win7 | +1 | a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
@@ -79,7 +81,8 @@ Some notes on current bugs:
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | -1 | no voicing [not supported by JAWS]|
 | JAWS | IE11 |  Win8.1 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | IE10 |  Win7 | -1 | reads "blank" on each exploration |
+| JAWS | IE11 |  Win10 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE10 |  Win7 | -1 | no voicing; reads "blank" on each exploration |
 | JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
