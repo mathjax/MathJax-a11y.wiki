@@ -86,7 +86,8 @@ Some notes on current bugs:
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
 | Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
 | Orca | Web | Ubuntu 15.10 | -1 | no voicing [unclear if aria live regions are supported by Orca, e.g., no focus mode but walking works] |
-| Orca | Chrome(ium) | Ubuntu 15.10 | -1 | [unclear if supported by Orca, e.g., no focus mode, not even walking works] |
+| Orca | Chrome(ium) | Ubuntu 15.10 | -1 | [Chrome not accessible] |
+| Dolphin Screenreader | IE11 | Win10 | -1 | [does not seem to support live regions] |
  
 
 ### Other plans
