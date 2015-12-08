@@ -61,7 +61,7 @@ Some notes on current bugs:
 | NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
 | VoiceOver | Chrome | OSX | +1 | no bugs |
-| VoiceOver | Firefox | OSX | -1 | no voicing |
+| VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
 | Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
 | Window Eyes | Chrome | Win10 | +1 | no bugs  |
 | Window Eyes | MS Edge | Win10 | +1 | no bugs |
