@@ -80,7 +80,7 @@ Some notes on current bugs:
 | JAWS | Chrome |  WinXP | +1 | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win7 | +1 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
-| JAWS | MS Edge |  Win10 | -1 | no voicing [not supported by JAWS]|
+| JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
 | JAWS | IE11 |  Win8.1 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | IE11 |  Win10 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | IE10 |  Win7 | -1 | no voicing; reads "blank" on each exploration |
