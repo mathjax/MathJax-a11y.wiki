@@ -72,7 +72,8 @@ Some notes on current bugs:
 | Window Eyes | Firefox | Win7 | +1 | no voicing |
 | Window Eyes | Chrome | Win7 | +1 | a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | Window Eyes | IE 10 | Win7 | +1 | no bugs |
-| Window Eyes 9.1 |  | WinXP | | | 
+| Window Eyes 9.1 | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
+| Window Eyes 9.1 | Chrome | WinXP |  | https cert issue with SRE | 
 | JAWS | Firefox |  WinXP | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win7 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win10 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
