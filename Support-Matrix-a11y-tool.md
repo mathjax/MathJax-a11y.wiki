@@ -65,8 +65,8 @@ Some notes on current bugs:
 | Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
 | Window Eyes | Chrome | Win10 | +1 | no bugs  |
 | Window Eyes | MS Edge | Win10 | +1 | no bugs |
-| Window Eyes | Firefox | Win8.1 | -1 | no voicing |
-| Window Eyes | Chrome | Win8.1 | -1 | no voicing |
+| Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes | Chrome | Win8.1 | +1 | no bugs |
 | Window Eyes | IE 11 | Win10 | -1 | no voicing |
 | Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win7 | +1 | no voicing |
