@@ -47,18 +47,18 @@ Some notes on current bugs:
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
 | ------------- | ------- | ----- | ------- | ---- |
 | ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
-| NVDA | Firefox | WinXP | +1 |initial full speech string is not voiced |
-| NVDA | Firefox | Win7 | +1 |initial full speech string is not voiced |
-| NVDA | Firefox | Win8.1 | +1 |initial full speech string is not voiced |
-| NVDA | Firefox | Win10 | +1 |initial full speech string is not voiced |
+| NVDA | Firefox | WinXP | 0 |initial full speech string is not voiced |
+| NVDA | Firefox | Win7 | 0 |initial full speech string is not voiced |
+| NVDA | Firefox | Win8.1 | 0 |initial full speech string is not voiced |
+| NVDA | Firefox | Win10 | 0 |initial full speech string is not voiced |
 | NVDA | Chrome | WinXP | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win7 | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
 | NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
-| NVDA | IE11 | Win10 | +1 | initial speech string is not voiced |
-| NVDA | IE11 | Win8.1 | +1 | initial speech string is not voiced |
-| NVDA | IE10 | Win7 | +1 | initial speech string is not voiced |
+| NVDA | IE11 | Win10 | 0 | initial speech string is not voiced |
+| NVDA | IE11 | Win8.1 | 0 | initial speech string is not voiced |
+| NVDA | IE10 | Win7 | 0 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
@@ -73,7 +73,7 @@ Some notes on current bugs:
 | Window Eyes | Chrome | Win7 | +1 | a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | Window Eyes | IE 10 | Win7 | +1 | no bugs |
 | Window Eyes 9.1 | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
-| Window Eyes 9.1 | Chrome | WinXP |  | https cert issue with SRE | 
+| Window Eyes 9.1 | Chrome | WinXP | ?? | https cert issue with SRE | 
 | JAWS | Firefox |  WinXP | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win7 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win10 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
@@ -88,7 +88,7 @@ Some notes on current bugs:
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
-| Orca | Firefox | Ubuntu 15.10 | +1 | initial full speech string is not voiced |
+| Orca | Firefox | Ubuntu 15.10 | 0 | initial full speech string is not voiced |
 | Orca | Web | Ubuntu 15.10 | DNA | [WebKitGTK not fully accessible] |
 | Orca | Chrome(ium) | Ubuntu 15.10 | DNA | [Chrome not accessible] |
 | Dolphin Screenreader | IE11 | Win10 | -1 | [does not seem to support live regions] |
