@@ -37,6 +37,7 @@ Some notes on current bugs:
 
 * IE
   * currently, the a11y tool  does not support IE<10.
+    * regression for IE 10: https://github.com/mathjax/MathJax-RespEq/issues/51
 * Mobile
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * We have implemented an indicator to inform the user that the tool is present.
