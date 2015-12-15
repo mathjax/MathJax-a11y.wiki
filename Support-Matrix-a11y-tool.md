@@ -57,7 +57,7 @@ Some notes on current bugs:
 | NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
 | NVDA | IE11 | Win10 | +1 | [requires mode switching] |
 | NVDA | IE11 | Win8.1 | +1 | no bugs |
-| NVDA | IE10 | Win7 | 0 | initial speech string is not voiced |
+| NVDA | IE10 | Win7 | +1 | no bugs |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
