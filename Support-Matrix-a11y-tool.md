@@ -41,21 +41,21 @@ Some notes on current bugs:
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * We have implemented an indicator to inform the user that the tool is present.
 * We have implemented an indicator to indicate when hitting an "edge" (both horizontally and vertically)
-* The "Usable?" numbers means the following: +1 means "minor bugs", 0 means "significant bugs but usable", -1 means "serious bugs, not usable".
+* The "Usable?" numbers means the following: +1 means "minor bugs", 0 means "significant bugs but usable", -1 means "serious bugs, not usable"; DNA means "does not apply" (usually means AT does not support that browser/OS combination).
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
 | ------------- | ------- | ----- | ------- | ---- |
 | ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
-| NVDA | Firefox | WinXP | 0 |initial full speech string is not voiced |
-| NVDA | Firefox | Win7 | 0 |initial full speech string is not voiced |
-| NVDA | Firefox | Win8.1 | 0 |initial full speech string is not voiced |
-| NVDA | Firefox | Win10 | 0 |initial full speech string is not voiced |
-| NVDA | Chrome | WinXP | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win7 | 0 |initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win8.1 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
-| NVDA | Chrome | Win10 | 0 | initial speech string is not voiced; sometimes first node of a layer is  not voiced|
+| NVDA | Firefox | WinXP | +1 |no bugs |
+| NVDA | Firefox | Win7 | +1 | no bugs |
+| NVDA | Firefox | Win8.1 | +1 | no bugs |
+| NVDA | Firefox | Win10 | +1 | no bugs |
+| NVDA | Chrome | WinXP | +1 | [requires mode switching] |
+| NVDA | Chrome | Win7 | +1 | [requires mode switching] |
+| NVDA | Chrome | Win8.1 | +1 | [requires mode switching] |
+| NVDA | Chrome | Win10 | +1 | [requires mode switching] |
 | NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
-| NVDA | IE11 | Win10 | 0 | initial speech string is not voiced |
+| NVDA | IE11 | Win10 | +1 | [requires mode switching] |
 | NVDA | IE11 | Win8.1 | 0 | initial speech string is not voiced |
 | NVDA | IE10 | Win7 | 0 | initial speech string is not voiced |
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
