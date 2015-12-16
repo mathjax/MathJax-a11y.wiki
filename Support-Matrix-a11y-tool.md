@@ -54,7 +54,7 @@ Some notes on current bugs:
 | NVDA | Chrome | Win7 | +1 | [requires mode switching] |
 | NVDA | Chrome | Win8.1 | +1 | [requires mode switching] |
 | NVDA | Chrome | Win10 | +1 | [requires mode switching] |
-| NVDA | MS Edge | Win10 | DNA | [Edge issues prevent MathML support by NVDA] |
+| NVDA | MS Edge | Win10 | DNA | [Edge issues prevent support by NVDA] |
 | NVDA | IE11 | Win10 | +1 | [requires mode switching] |
 | NVDA | IE11 | Win8.1 | +1 | no bugs |
 | NVDA | IE10 | Win7 | +1 | no bugs |
