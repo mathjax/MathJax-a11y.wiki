@@ -41,7 +41,7 @@ Some notes on current bugs:
   * we do not yet support mobile browsers / touchscreen interfaces but have plans for it.
 * We have implemented an indicator to inform the user that the tool is present.
 * We have implemented an indicator to indicate when hitting an "edge" (both horizontally and vertically)
-* The "Usable?" numbers means the following: +1 means "minor bugs", 0 means "significant bugs but usable", -1 means "serious bugs, not usable"; DNA means "does not apply" (usually means AT does not support that browser/OS combination).
+* Regarding the "Usable?" numbers below: +1 means "minor bugs", 0 means "significant bugs but usable", -1 means "serious bugs, not usable"; DNA means "does not apply" (usually means AT does not support that browser/OS combination).
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
 | ------------- | ------- | ----- | ------- | ---- |
