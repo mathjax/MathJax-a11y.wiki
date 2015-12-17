@@ -146,4 +146,5 @@ Some notes on current bugs:
 * Win 10, JAWS, Chrome: like WIn7/8
 * Win 10, JAWS, Edge. No game. But the label is being read "math". Great...
 
-* ChromeVox: initial announcement is not heard; no mode switching necessary; label is read "math, application". 
+* ChromeVox: initial announcement is not read; no mode switching necessary; label is read "math, application". 
+* Orca Firefox: initial announcement not read; mode switching necessary (to use arrow keys); label is red "math, embedded"
