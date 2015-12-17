@@ -131,7 +131,7 @@ Some notes on current bugs:
 * Win10 Win7 JAWS IE10: initial announcement read ; mode switching not necessary; when focusing, label is read "math". Perfect score.
 * Win 7, JAWS, Chrome: initial announcement read;  mode switching necessary (for arrow keys); on focus reads title of page ("MathJax accesibility tool").
 * Win7 JAWS FF: initial announcement read ; mode switching not necessary; when focusing, label is read "math". Perfect score.
-*NVDA Edge: no announcement, no label, no voicing -- no change...
+* NVDA Edge: no announcement, no label, no voicing -- no change...
 * Win 10 NVDA Chrome: as Win7/8
 * Win 10 NVDA IE11: as Win 8.
 * Win 10 NVDA FF: as Win7/8.
