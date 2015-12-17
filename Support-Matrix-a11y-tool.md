@@ -101,3 +101,46 @@ Some notes on current bugs:
   * nvda, jaws, window eyees have silent install options.
   * chocolatey (mentioned in provisioning windows vagrant boxes) has nvda and jaws packages
   
+
+
+### notes
+
+#### Pull #54
+
+XP,JAWS 15, Chrome: initial announcement is heard; needs mode switching; when putting eq in focus, JAWS seems to read the page title tag instead of the aria-label
+(mode switching only for navigation; starting the walker and reading first line happens in any mode)
+XP JAWS 15, FF: initial announcement heard; no mode switching necessary; when focusing, reads "entering application region, math", i.e., label is picked up. Perfect score.
+I didn't check NVDA for those. Let's double back
+XP NVDA, FF: initial announcement read ; no mode switching necessary; when focusing, reads just the label. Perfect score.
+XP NVDA, Chrome: initial announcement read ; mode switching necessary; when focusing, does not read label. Earcon issue.
+XP WindowEyes, FF: initial announcement read ; mode switching necessary; when focusing, "application application main window", i.e., does not read label.
+XP WindowEyes, Chrome: initial announcement not read ; no mode switching necessary; when focusing, does not read label. Does not read anything anymore :disappointed: When starting the walker you hear a funky slurring "space-ehehehe" and then nothing when exploring.
+Win7 NVDA IE10: initial announcement read ; mode switching not necessary (I'm not 100% sure, NVDA's ux is weird sometimes); when focusing, "math application math". earcon works. Perfect score.
+Win7 NVDA, Chrome: initial announcement read ; mode switching necessary; when focusing, does not read label.
+Win7 NVDA, FF: initial announcement read ; no mode switching necessary; when focusing, reads "math", i.e., the label. Perfect score.
+Win8.1 NVDA FF: same as Win7
+Win 8.1 NVDA IE11: same as FF on Win7
+Win 8.1 NVDA Chrome: same as Win 7
+Win 8.1 WindowEyes IE11:  initial announcement read ; mode switching not necessary; when focusing, "application math". Perfect score
+actually "math math application" is read for the label. Still, good enough for me.
+Win 8.1 WindowEyes FF:  initial announcement read ; mode switching not necessary; when focusing, "application application main window".
+Win 8.1 WindowEyes Chrome: no announcement read (though speech is cut off); mode switching not necessary; no label voiced, no speech voiced during navigation (with "speech cut off" I mean that it starts reading say "quadratic euqation" from the combo box and cuts that off.
+Win 8.1, JAWS, IE11: initial announcement read;  no mode switching necessary; on focus reads label ("math"). Perfect score.
+Win 8.1, JAWS, Chrome: initial announcement read;  mode switching necessary; on focus reads title of page ("MathJax accesibility tool").
+Win10 Win7 JAWS IE10: initial announcement read ; mode switching not necessary; when focusing, label is read "math". Perfect score.
+Win 7, JAWS, Chrome: initial announcement read;  mode switching necessary (for arrow keys); on focus reads title of page ("MathJax accesibility tool").
+Win7 JAWS FF: initial announcement read ; mode switching not necessary; when focusing, label is read "math". Perfect score.NVDA Edge: no announcement, no label, no voicing -- no change...
+Win 10 NVDA Chrome: as Win7/8
+Win 10 NVDA IE11: as Win 8.
+Win 10 NVDA FF: as Win7/8.
+Win 10, JAWS, IE11: like Win 8.
+Win 7 WindowEyes 9.3 IE10:  initial announcement read ; mode switching not necessary; when focusing, label is read "math, math pane".
+Win 7 WindowEyes 9.3 Chrome: same as Win8
+Win 7 Windows Eyes 9.3 FF: same as Win8.
+Win 10, WindowEyes, Edge: announcement read; mode switching not necessary; on focus, label is read "math, math application".
+Win 10 WindowEyes, Chrome: same as Win7/8
+Win 10 WindowEyes, FF: same as Win7/8/XP
+Win 10 WindowEyes, IE11: same as Edge.
+Win 10, JAWS, FF: like Win 7/8.
+Win 10, JAWS, Chrome: like WIn7/8
+Win 10, JAWS, Edge. No game. But the label is being read "math". Great...
