@@ -111,12 +111,11 @@ Some notes on current bugs:
 * XP,JAWS 15, Chrome: initial announcement is heard; needs mode switching; when putting eq in focus, JAWS seems to read the page title tag instead of the aria-label
 * (mode switching only for navigation; starting the walker and reading first line happens in any mode)
 * XP JAWS 15, FF: initial announcement heard; no mode switching necessary; when focusing, reads "entering application region, math", i.e., label is picked up. Perfect score.
-* I didn't check NVDA for those. Let's double back
 * XP NVDA, FF: initial announcement read ; no mode switching necessary; when focusing, reads just the label. Perfect score.
-* XP NVDA, Chrome: initial announcement read ; mode switching necessary; when focusing, does not read label. Earcon issue.
+* XP NVDA, Chrome: initial announcement read ; mode switching necessary; when focusing, does not read label.
 * XP WindowEyes, FF: initial announcement read ; mode switching necessary; when focusing, "application application main window", i.e., does not read label.
 * XP WindowEyes, Chrome: initial announcement not read ; no mode switching necessary; when focusing, does not read label. Does not read anything anymore :disappointed: When starting the walker you hear a funky slurring "space-ehehehe" and then nothing when exploring.
-* Win7 NVDA IE10: initial announcement read ; mode switching not necessary (I'm not 100% sure, NVDA's ux is weird sometimes); when focusing, "math application math". earcon works. Perfect score.
+* Win7 NVDA IE10: initial announcement read ; mode switching not necessary; when focusing, "math application math". Perfect score.
 * Win7 NVDA, Chrome: initial announcement read ; mode switching necessary; when focusing, does not read label.
 * Win7 NVDA, FF: initial announcement read ; no mode switching necessary; when focusing, reads "math", i.e., the label. Perfect score.
 * Win8.1 NVDA FF: same as Win7
