@@ -73,17 +73,17 @@ Some notes on current bugs:
 | Window Eyes | Chrome | Win10 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works, WE seems to voice but to get cut-off |
 | Window Eyes | Chrome | Win8.1 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off |
 | Window Eyes | Chrome | Win7 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off; a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
-| JAWS | Firefox |  WinXP | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win7 | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win10 | +1 |reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win10 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
-| JAWS | IE11 |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | IE11 |  Win10 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | IE10 |  Win7 | -1 | no voicing; reads "blank" on each exploration |
-| JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE11 |  Win8.1 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
+| JAWS | IE11 |  Win10 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]|
+| JAWS | IE10 |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
+| JAWS | FF |  Win8.1 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
