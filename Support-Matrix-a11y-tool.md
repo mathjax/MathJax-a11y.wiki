@@ -62,26 +62,26 @@ Some notes on current bugs:
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
 | Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win10 | +1 | no bugs  |
+| Window Eyes | Chrome | Win10 | -1 | walker works well, WE seems to voice but then gets cut-off |
 | Window Eyes | MS Edge | Win10 | +1 | no bugs |
 | Window Eyes | IE 11 | Win10 | +1 | no bugs |
 | Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win8.1 | +1 | no bugs |
+| Window Eyes | Chrome | Win8.1 | -1 | walker works well, WE seems to voice but then gets cut-off |
 | Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win7 | +1 | no voicing |
 | Window Eyes | Chrome | Win7 | +1 | a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | Window Eyes | IE 10 | Win7 | +1 | no bugs |
 | Window Eyes 9.1 | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
-| Window Eyes 9.1 | Chrome | WinXP | ?? | https cert issue with SRE | 
-| JAWS | Firefox |  WinXP | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank"); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win7 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank") -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win10 | +1 | artifacts precede speech output (page title on first element in level, otherwise "blank")  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | +1 | artifacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | +1 | artifacts precede speech output (see above)  -- this can disappear after a while; reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| Window Eyes 9.1 | Chrome | WinXP | -1 | walker works well, WE seems to voice but then gets cut-off | 
+| JAWS | Firefox |  WinXP | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win7 | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win10 | +1 |reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win7 | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
-| JAWS | IE11 |  Win8.1 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS | IE11 |  Win10 | +1 | artefacts precede speech output (see above); reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE11 |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
+| JAWS | IE11 |  Win10 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | IE10 |  Win7 | -1 | no voicing; reads "blank" on each exploration |
 | JAWS | FF |  Win8.1 | +1 | reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
