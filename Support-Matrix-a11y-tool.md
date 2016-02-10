@@ -61,18 +61,18 @@ Some notes on current bugs:
 | VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
-| Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win10 | -1 | walker works well, WE seems to voice but then gets cut-off |
-| Window Eyes | MS Edge | Win10 | +1 | no bugs |
-| Window Eyes | IE 11 | Win10 | +1 | no bugs |
-| Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | Chrome | Win8.1 | -1 | walker works well, WE seems to voice but then gets cut-off |
-| Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes (9.1) | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win7 | +1 | no voicing |
-| Window Eyes | Chrome | Win7 | +1 | a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
+| Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
 | Window Eyes | IE 10 | Win7 | +1 | no bugs |
-| Window Eyes 9.1 | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
-| Window Eyes 9.1 | Chrome | WinXP | -1 | walker works well, WE seems to voice but then gets cut-off | 
+| Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
+| Window Eyes | IE 11 | Win10 | +1 | no bugs |
+| Window Eyes | MS Edge | Win10 | +1 | no bugs |
+| Window Eyes (9.1) | Chrome | WinXP | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works, WE seems to voice but to get cut-off | 
+| Window Eyes | Chrome | Win10 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works, WE seems to voice but to get cut-off |
+| Window Eyes | Chrome | Win8.1 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off |
+| Window Eyes | Chrome | Win7 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off; a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | JAWS | Firefox |  WinXP | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win7 | +1 | reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
 | JAWS | Firefox |  Win10 | +1 |reads raw MathML from AsssitiveMML when focusing on expression; voices dashes (plus-or-minus)|
