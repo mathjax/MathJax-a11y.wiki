@@ -62,7 +62,7 @@ Some notes on current bugs:
 | VoiceOver | Chrome | OSX | +1 | no bugs |
 | VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
 | Window Eyes (9.1) | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | Firefox | Win7 | +1 | no voicing |
+| Window Eyes | Firefox | Win7 | -1 | no voicing |
 | Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
 | Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
 | Window Eyes | IE 10 | Win7 | +1 | no bugs |
