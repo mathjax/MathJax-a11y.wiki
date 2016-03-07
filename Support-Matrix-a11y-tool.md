@@ -28,6 +28,8 @@ Special screenreader modes
   * VoiceOver: no mode but shift+ctrl+cmd+KEY will trigger direct input
   * ChromeVox: no extra switching necessary
   * Orca: ORCA+A (default: INS)
+* Other useful notes
+  * JAWS has a feature [Move to (Previous) Clickable Element](http://doccenter.freedomscientific.com/doccenter/archives/training/jawskeystrokes.htm) which should allow users to jump (back) to the next math and start the walker. (@pkra couldn't get it to work outside IE though and triggering the walker seems still hard).
 
 ### Results.
 
