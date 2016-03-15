@@ -2,7 +2,11 @@ For background on the larger project, see https://github.com/mathjax/MathJax/wik
 
 ## Demo 
 
-A demo is available at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
+
+* A demo for testing individual equations is available at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
+* A content demo is available at http://mathjax.github.io/MathJax-RespEq/examples/Struik-speech.html
+  * This demo generates speech in aria-labels and adds the optional exploration tool to every equation
+  * note: this might take 30-60 seconds to fully render right now. An aria live region will be used to annouce completion to AT.
 
 ## Videos
 
