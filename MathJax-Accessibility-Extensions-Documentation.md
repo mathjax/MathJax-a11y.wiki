@@ -7,7 +7,7 @@ The MathJax Accessibility Extensions provide several features for enabling acces
 * `Semantic-Collapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens
 * `Semantic-Complexity.js`, an internal extension that estimates the complexity of an expression and its subexpressions [used by Semantic-Collapse and Assistive-Explore]
 * `Semantic-MathML.js`, an extension that coordinates between MathJax and `sre_mathjax.js`.
-* `sre_mathjax.js` (and its components), a custom build of [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/) (an enhanced version of ChromeVox's math support), providing semantic enrichment and speech-text generation.
+* `sre_mathjax.js` (and its components), a custom build of [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/), providing semantic enrichment and speech-text generation.
 
 ### Quick start 
 
