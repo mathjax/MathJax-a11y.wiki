@@ -55,15 +55,16 @@ MathJax.Hub.Config({
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
-      walker: 'syntactic', // rules for the exploration tool. Possible values: dummy, syntactic, semantic
-      highlight: 'none', // types of highlighting. Possible values: none, hover, flame
-      background: 'blue', // background color used when highlighting. Possible values: blue, red, green, yellow, cyan, magenta, white, black
-      foreground: 'black', // foreground/text color used when highlighting. Possible values: black, white, magenta, cyan, yellow, green, red, blue
-      speech: true, // activates speech text generation. Possible values: true, false
-      generation: 'lazy', // level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
-      subtitle: true, // activates subtitles with speech text. Possible values: true, false
-      ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
-
+```javascript
+walker: 'syntactic', // rules for the exploration tool. Possible values: dummy, syntactic, semantic
+highlight: 'none', // types of highlighting. Possible values: none, hover, flame
+background: 'blue', // background color used when highlighting. Possible values: blue, red, green, yellow, cyan, magenta, white, black
+foreground: 'black', // foreground/text color used when highlighting. Possible values: black, white, magenta, cyan, yellow, green, red, blue
+speech: true, // activates speech text generation. Possible values: true, false
+generation: 'lazy', // level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
+subtitle: true, // activates subtitles with speech text. Possible values: true, false
+ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
+```
 
 ### Important notes on compatibility
 
