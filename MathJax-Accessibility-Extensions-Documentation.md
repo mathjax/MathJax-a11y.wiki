@@ -75,12 +75,12 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
   menuSettings: {
-    'responsiveRendering': false, // true, false
-    'autoCollapse': false, // true, false
+    'collapse?': true, // true, false
+    'autoCollapse?': false, // true, false
   }
 ```
 
-* `responsiveRendering`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
+* `collapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
 * `autoCollapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
 
 
