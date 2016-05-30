@@ -59,15 +59,15 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
   menuSettings: {
-    'collapse': false,
-    'responsive':false,
-    'explorer': false
+    'collapse': false, // true, false
+    'responsive':false, // true, false
+    'explorer': false // true, false
   }
 ```
 
-* `collapse`: a switch to load the extension `Semantic-Collapse.js` with its default settings.
-* `responsive`: a switch to load the extension `Semantic-Collapse.js` but configure it to automatically collapse equations when the viewport is resized.
-* `explorer`: a switch to load the extension `Assistive-Explorer.js` with its default settings.
+* `collapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
+* `responsive`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
+* `explorer`: if set to `true`, this loads the extension `Assistive-Explorer.js` with its default settings (cf. below).
 
 #### `Assistive-Explorer.js`
 
