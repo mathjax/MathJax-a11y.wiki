@@ -11,7 +11,9 @@ The MathJax Accessibility Extensions provide several features for enabling acces
 
 ### Quick start 
 
-For now (MathJax v2.6 and below), you will need to [load the extensions from the third party extension repository](http://docs.mathjax.org/en/latest/options/ThirdParty.html#mathjax-third-party-extension-repository); this will be simplified in future releases. For this, you first set a custom configuration path, e.g., by adding
+For now (MathJax v2.6 and below), you will need to [load the extensions from the third party extension repository](http://docs.mathjax.org/en/latest/options/ThirdParty.html#mathjax-third-party-extension-repository); this will be simplified in future releases. 
+
+To load from that repository, you first set a custom configuration path, e.g., by adding
 
 ```html
 <script type="text/x-mathjax-config">
@@ -34,7 +36,7 @@ MathJax.Hub.Config({
 
 By default, the Accessibility Extension will not load any of its sub-extensions, but merely extend the menu with options for users to opt-in.
 
-A page owner can activate the sub-extensions by loading them directly or by using the `menuSettings` configuration option, e.g.,
+A page author can activate the sub-extensions by loading them directly or by using the `menuSettings` configuration option, e.g.,
 
 <script type="text/x-mathjax-config">
 MathJax.Hub.Config({
@@ -51,6 +53,22 @@ MathJax.Hub.Config({
 
 ### Configuration options of the extensions.
 
+#### `Accessibility-Extension.js`
+
+This extension has no configuration block of its own but is controlled via the MathJax Menu settings. Below are the options in their default setting.
+
+```javascript
+  menuSettings: {
+    'collapse': false,
+    'responsive':false,
+    'explorer': false
+  }
+```
+
+* `collapse`: a switch to load the extension `Semantic-Collapse.js` with its default settings.
+* `responsive`: a switch to load the extension `Semantic-Collapse.js` but configure it to automatically collapse equations when the viewport is resized.
+* `explorer`: a switch to load the extension `Assistive-Explorer.js` with its default settings.
+
 #### `Assistive-Explorer.js`
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
@@ -65,6 +83,10 @@ generation: 'lazy', // level of detail in speech text for the aria-label (as opp
 subtitle: true, // activates subtitles with speech text. Possible values: true, false
 ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
 ```
+
+#### `Semantic-Collapse.js`, `Semantic-Complexity.js`, * `Semantic-MathML.js`, `sre_mathjax.js`
+
+These extensions do not expose any settings for a page author.
 
 ### Important notes on compatibility
 
