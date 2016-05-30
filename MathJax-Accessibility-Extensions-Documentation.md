@@ -69,6 +69,21 @@ This extension has no configuration block of its own but is controlled via the M
 * `responsive`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
 * `explorer`: if set to `true`, this loads the extension `Assistive-Explorer.js` with its default settings (cf. below).
 
+#### `Semantic-Collapse.js`
+
+This extension has no configuration block of its own but is controlled via the MathJax Menu settings. Below are the options in their default setting when the extension is loaded:
+
+```javascript
+  menuSettings: {
+    'responsiveRendering': false, // true, false
+    'autoCollapse': false, // true, false
+  }
+```
+
+* `responsiveRendering`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
+* `autoCollapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
+
+
 #### `Assistive-Explorer.js`
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
@@ -84,7 +99,7 @@ subtitle: true, // activates subtitles with speech text. Possible values: true, 
 ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
 ```
 
-#### `Semantic-Collapse.js`, `Semantic-Complexity.js`, * `Semantic-MathML.js`, `sre_mathjax.js`
+#### `Semantic-Complexity.js`, * `Semantic-MathML.js`, `sre_mathjax.js`
 
 These extensions do not expose any settings for a page author.
 
