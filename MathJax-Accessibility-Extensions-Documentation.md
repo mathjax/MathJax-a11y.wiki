@@ -1,0 +1,59 @@
+### Introduction
+
+The MathJax Accessibility Extensions provide several features for enabling accessible rendering of equations. These come in the form of several [MathJax extensions](http://docs.mathjax.org/en/latest/advanced/extension-writing.html):
+
+* `Accessibility-Extension.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality.
+* `Assistive-Explore.js`
+* `Semantic-Collapse.js`
+* `Semantic-Complexity.js`
+* `Semantic-MathML.js`
+
+All of these extensions rely on `sre_mathjax.js` and its various components, a specializd copy of [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/) (an extended version of ChromeVox).
+
+### Quick start 
+
+For now (MathJax v2.6 and below), you will need to [load the extensions from the third party extension repository](http://docs.mathjax.org/en/latest/options/ThirdParty.html#mathjax-third-party-extension-repository); this will be simplified in future releases. For this, you first set a custom configuration path, e.g., by adding
+
+```html
+<script type="text/x-mathjax-config">
+  MathJax.Ajax.config.path["Contrib"] = "https://cdn.mathjax.org/mathjax/contrib";
+</script>
+```
+
+**before** you load MathJax js.
+
+Then you can add the extensions to your configuration's `extensions` array, e.g.,
+
+```html
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  // ...your configuration options...
+  extensions: ["[Contrib]/Accessibility-Extension.js"]
+});
+</script>
+```
+
+By default, the Accessibility Extension will not load any of its sub-extensions, but merely extend the menu with options for users to opt-in.
+
+A page owner can activate the sub-extensions by loading them directly or by using the `menuSettings` configuration option, e.g.,
+
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  // ...your configuration options...
+  extensions: ["[Contrib]/Accessibility-Extension.js"]
+  menuSettings: {
+    'collapse': true,
+    //'responsive':true,
+    //'explorer': true
+  }
+});
+</script>
+
+
+### Configuration options of the extensions.
+
+### Important notes on compatibility
+
+When a user activates the Accessibility Extension's speech generation, the extension will disable the `AssistiveMML` extension (automatically loaded with MathJax v2.6+); otherwise, some screenreaders would read the math twice.
+
+Accordingly, if a page author configures the MathJax Accessibility extension to **always** produce speech text, then they should disable the AssistiveMML extension.
