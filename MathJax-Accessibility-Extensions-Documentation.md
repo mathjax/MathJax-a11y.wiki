@@ -104,7 +104,7 @@ The application for keyboard navigation allows users to explore sub-expressions 
   * When moving down, navigation will start at the left-most sub-expression of the level. 
   * The application plays an aural indicator (earcon) if the user is at the bottom/top level of the tree.
 * <kbd>LEFT</kbd>/<kbd>RIGHT</kbd>: navigate the current level in the sub-expression tree horizontally.
-* <kbd>ENTER></kbd>:  switch collapsed state of the current sub-expression and regenerate speech-text to match (e.g.,, provide summary upon collapsing).
+* <kbd>ENTER</kbd>:  switch collapsed state of the current sub-expression and regenerate speech-text to match (e.g.,, provide summary upon collapsing).
 * <kbd>SHIFT</kbd>: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
