@@ -59,13 +59,15 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
   menuSettings: {
-    'collapsible': true, // true, false
-    'autocollapse': false, // true, false
+    'collapse': false, // true, false
+    'responsive':false, // true, false
+    'explorer': false // true, false
   }
 ```
 
-* `collapsible`: if set to `true` , this enables users to manually collapse sub-expressions by left-click or touch (for keyboard controls, see `assitive-explorer` below).
-* `autocollapse`: if set to `true`, MathJax will automatically collapse sub-expressions so that the resulting equation fits the viewport width; this will be repeated whenever the viewport width changes.
+* `collapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
+* `responsive`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
+* `explorer`: if set to `true`, this loads the extension `Assistive-Explorer.js` with its default settings (cf. below).
 
 #### `Semantic-Collapse.js`
 
