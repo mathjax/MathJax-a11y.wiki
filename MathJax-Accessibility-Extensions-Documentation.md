@@ -86,6 +86,24 @@ menuSettings: {
 
 #### `Assistive-Explorer.js`
 
+The Assitive-Explorer extension provides exploration tools for sub-expressions. It provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly highlighting and speech generation. 
+
+The highlighting provides highlights on hover or permanently using opacity to represent complexity.
+
+The top-level speech-text generation adds an aria-label to the outermost element of MathJax's output, providing various length options (so as to provide short summaries).
+
+The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys
+
+* <kbd>SHIFT+SPACE</kbd>: start application, when it is not running (requires focus). Otherwise: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
+* <kbd>ESC</kbd>: stop application.
+* <kbd>Up</kbd>/<kbd>Down</kbd>: move up or down the sub-expression tree. When moving down, navigation will start at the left-most sub-expression. The application will play an aural indicator (earcon) if the user is at the bottom/top level of the tree.
+* <kbd>Left</kbd>/<kbd>Right</kbd>: navigate the current level in the sub-expression tree horizontally.
+* <kbd>ENTER><kbd>:  switch collapse of the current sub-expression to get summary information.
+
+
+**NOTE:** When restarted, the application will continue where the user left off.
+**NOTE:** Depending on the implementation quality of the particular browser/screenreader/OS combination (especially Chrome and IE), users might have to disable screenreader reading modes (e.g., "browse mode" in NVDA, "virtual cursor" in JAWS) before being able to launch the application.
+
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
 ```javascript
@@ -100,18 +118,16 @@ Assistive: {
   ruleset: 'mathspeak-default' // mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
 },
 menuSettings: {
-  'collapse': false, // true, false
-  'responsive':false, // true, false
-  'explorer': false // true, false
+ //
 }
 ```
 
-* `walker`: specifies the rules for the exploration tool. Possible values: dummy, syntactic, semantic
-highlight: 'none', // types of highlighting. Possible values: none, hover, flame
-background: 'blue', // background color used when highlighting. Possible values: blue, red, green, yellow, cyan, magenta, white, black
-foreground: 'black', // foreground/text color used when highlighting. Possible values: black, white, magenta, cyan, yellow, green, red, blue
-speech: true, // activates speech text generation. Possible values: true, false
-generation: 'lazy', // level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
+* `walker`: specifies the rules for the exploration tool. The `semantic` mode tries to group subexpressions into connected parts (e.g., keep plus and the following summand together).
+* `highlight`: specifies the highlighting of subexpression complexity. If set to `hover`, hovering the pointer will highlight the sub-expression. If set to `flame`, highlighting will use opacity of the background color to indicate the complexity of a subexpression.
+* `background`: determines the background color used for highlighting.
+* `foreground`:  determines the foreground color used for highlighting.
+* `speech`: controls if speech text is generated.
+* `generation`: controls the level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
 subtitle: true, // activates subtitles with speech text. Possible values: true, false
 ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
 
