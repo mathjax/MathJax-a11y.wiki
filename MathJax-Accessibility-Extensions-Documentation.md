@@ -86,15 +86,15 @@ menuSettings: {
 
 #### `Assistive-Explorer.js`
 
-The Assitive-Explorer extension provides exploration tools for sub-expressions. It is the largest piece of the accessibility extensions.
+The Assistive-Explorer extension provides exploration tools for sub-expressions. It is the largest piece of the accessibility extensions.
 
-The extension provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly highlighting and speech generation. 
+The extension provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly, synchronized highlighting and speech-text generation. 
 
 The highlighting provides highlights on hover or permanently using opacity to represent complexity.
 
 The top-level speech-text generation adds an aria-label to the outermost element of MathJax's output, providing various length options (so as to provide short summaries).
 
-The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys
+The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys bindings:
 
 * <kbd>SHIFT+SPACE</kbd>: 
   * when not running: start application (requires focus)
