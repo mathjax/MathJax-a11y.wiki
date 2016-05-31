@@ -29,7 +29,7 @@ Then you can add the extensions to your configuration's `extensions` array, e.g.
 <script type="text/x-mathjax-config">
 MathJax.Hub.Config({
   // ...your configuration options...
-  extensions: ["[Contrib]/Accessibility-Extension.js"]
+  extensions: ["[Contrib]/a11y/Accessibility-Extension.js"]
 });
 </script>
 ```
