@@ -75,13 +75,13 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
   menuSettings: {
-    'collapse?': true, // true, false
-    'autoCollapse?': false, // true, false
+    'collapsible': true, // true, false
+    'autocollapse': false, // true, false
   }
 ```
 
-* `collapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
-* `autoCollapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` but configures it to automatically collapse equations to fit the viewport and reacts to changes of the viewport width.
+* `collapsible`: if set to `true` , this enables users to manually collapse sub-expressions using left-click or single tap on touchscreens. (For keyboard controls, see `assitive-explorer` below.)
+* `autocollapse`: if set to `true`, the extension will automatically collapse sub-expressions to allow the resulting equation to fit in the viewport width and will react to changes in viewport width.
 
 
 #### `Assistive-Explorer.js`
