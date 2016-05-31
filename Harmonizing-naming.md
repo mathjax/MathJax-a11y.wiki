@@ -23,10 +23,10 @@ I'm using hyphenated names but could just as well be CamelCase
   * rationale: 
      * the prefix is not very meaningful to users and the extension only builds on the semantic enrichment
 * `Semantic-Complexity.js`
-  * `complexity`, `mj-complexity`.
+  * `complexity` (prefix)
   * rationale:
     * see above
 * `Semantic-MathML.js` 
-  * `semantic-mathml`, `semantic-mml`
+  * `semantic-mathml`, `semantic-mml`, `semantic-enrich`, `sem-enrich`
 * `sre_mathjax.js`
   * `sre` with prefix
