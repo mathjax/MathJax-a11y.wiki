@@ -58,11 +58,11 @@ MathJax.Hub.Config({
 This extension has no configuration block of its own but is controlled via the MathJax Menu settings. Below are the options in their default setting.
 
 ```javascript
-  menuSettings: {
-    'collapse': false, // true, false
-    'responsive':false, // true, false
-    'explorer': false // true, false
-  }
+menuSettings: {
+  'collapse': false, // true, false
+  'responsive':false, // true, false
+  'explorer': false // true, false
+}
 ```
 
 * `collapse`: if set to `true`, this loads the extension `Semantic-Collapse.js` with its default settings (cf. below)
@@ -74,10 +74,10 @@ This extension has no configuration block of its own but is controlled via the M
 This extension has no configuration block of its own but is controlled via the MathJax Menu settings. Below are the options in their default setting when the extension is loaded:
 
 ```javascript
-  menuSettings: {
-    'collapsible': true, // true, false
-    'autocollapse': false, // true, false
-  }
+menuSettings: {
+  'collapsible': true, // true, false
+  'autocollapse': false, // true, false
+}
 ```
 
 * `collapsible`: if set to `true` , this enables users to manually collapse sub-expressions using left-click or single tap on touchscreens. (For keyboard controls, see `assitive-explorer` below.)
@@ -89,7 +89,24 @@ This extension has no configuration block of its own but is controlled via the M
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
 ```javascript
-walker: 'syntactic', // rules for the exploration tool. Possible values: dummy, syntactic, semantic
+Assistive: {
+  walker: 'syntactic', // dummy, syntactic, semantic
+  highlight: 'none', // none, hover, flame
+  background: 'blue', // blue, red, green, yellow, cyan, magenta, white, black
+  foreground: 'black', // black, white, magenta, cyan, yellow, green, red, blue
+  speech: true, // true, false
+  generation: 'lazy', // eager, mixed, lazy
+  subtitle: true, // true, false
+  ruleset: 'mathspeak-default' // mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
+},
+menuSettings: {
+  'collapse': false, // true, false
+  'responsive':false, // true, false
+  'explorer': false // true, false
+}
+```
+
+* `walker`: specifies the rules for the exploration tool. Possible values: dummy, syntactic, semantic
 highlight: 'none', // types of highlighting. Possible values: none, hover, flame
 background: 'blue', // background color used when highlighting. Possible values: blue, red, green, yellow, cyan, magenta, white, black
 foreground: 'black', // foreground/text color used when highlighting. Possible values: black, white, magenta, cyan, yellow, green, red, blue
@@ -97,7 +114,7 @@ speech: true, // activates speech text generation. Possible values: true, false
 generation: 'lazy', // level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
 subtitle: true, // activates subtitles with speech text. Possible values: true, false
 ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
-```
+
 
 #### `Semantic-Complexity.js`, * `Semantic-MathML.js`, `sre_mathjax.js`
 
