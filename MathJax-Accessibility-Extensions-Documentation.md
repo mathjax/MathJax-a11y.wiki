@@ -96,9 +96,7 @@ The top-level speech-text generation adds an aria-label to the outermost element
 
 The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys bindings:
 
-* <kbd>SHIFT+SPACE</kbd>: 
-  * when not running: start application (requires focus)
-  * when running: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
+* <kbd>SHIFT+SPACE</kbd>: start application (requires focus)
   * **NOTE:** Depending on the implementation quality of the particular browser/screenreader/OS combination (especially Chrome and IE), users might have to disable screenreader reading modes (e.g., "browse mode" in NVDA, "virtual cursor" in JAWS) before being able to launch the application.
 * <kbd>ESC</kbd>: stop application.
   * **NOTE:** When restarted, the application will continue where the user left off.
@@ -107,6 +105,7 @@ The application for keyboard navigation allows users to explore sub-expressions 
   * The application plays an aural indicator (earcon) if the user is at the bottom/top level of the tree.
 * <kbd>LEFT</kbd>/<kbd>RIGHT</kbd>: navigate the current level in the sub-expression tree horizontally.
 * <kbd>ENTER></kbd>:  switch collapsed state of the current sub-expression and regenerate speech-text to match (e.g.,, provide summary upon collapsing).
+* <kbd>SHIFT</kbd>: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
