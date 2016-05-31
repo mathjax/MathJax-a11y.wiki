@@ -94,15 +94,19 @@ The top-level speech-text generation adds an aria-label to the outermost element
 
 The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys
 
-* <kbd>SHIFT+SPACE</kbd>: start application, when it is not running (requires focus). Otherwise: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
+* <kbd>SHIFT+SPACE</kbd>: 
+  * when not running: start application (requires focus)
+  * when running: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
+  * **NOTE:** Depending on the implementation quality of the particular browser/screenreader/OS combination (especially Chrome and IE), users might have to disable screenreader reading modes (e.g., "browse mode" in NVDA, "virtual cursor" in JAWS) before being able to launch the application.
 * <kbd>ESC</kbd>: stop application.
-* <kbd>Up</kbd>/<kbd>Down</kbd>: move up or down the sub-expression tree. When moving down, navigation will start at the left-most sub-expression. The application will play an aural indicator (earcon) if the user is at the bottom/top level of the tree.
-* <kbd>Left</kbd>/<kbd>Right</kbd>: navigate the current level in the sub-expression tree horizontally.
-* <kbd>ENTER><kbd>:  switch collapse of the current sub-expression to get summary information.
+  * **NOTE:** When restarted, the application will continue where the user left off.
+* <kbd>UP</kbd>/<kbd>DOWN</kbd>: move up or down the sub-expression tree. 
+  * When moving down, navigation will start at the left-most sub-expression of the level. 
+  * The application plays an aural indicator (earcon) if the user is at the bottom/top level of the tree.
+* <kbd>LEFT</kbd>/<kbd>RIGHT</kbd>: navigate the current level in the sub-expression tree horizontally.
+* <kbd>ENTER></kbd>:  switch collapse of the current sub-expression to get summary information.
 
 
-**NOTE:** When restarted, the application will continue where the user left off.
-**NOTE:** Depending on the implementation quality of the particular browser/screenreader/OS combination (especially Chrome and IE), users might have to disable screenreader reading modes (e.g., "browse mode" in NVDA, "virtual cursor" in JAWS) before being able to launch the application.
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
