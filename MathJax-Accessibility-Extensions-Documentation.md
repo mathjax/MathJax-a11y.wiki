@@ -86,7 +86,9 @@ menuSettings: {
 
 #### `Assistive-Explorer.js`
 
-The Assitive-Explorer extension provides exploration tools for sub-expressions. It provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly highlighting and speech generation. 
+The Assitive-Explorer extension provides exploration tools for sub-expressions. It is the largest piece of the accessibility extensions.
+
+The extension provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly highlighting and speech generation. 
 
 The highlighting provides highlights on hover or permanently using opacity to represent complexity.
 
@@ -131,12 +133,12 @@ menuSettings: {
 * `background`: determines the background color used for highlighting.
 * `foreground`:  determines the foreground color used for highlighting.
 * `speech`: controls if speech text is generated.
-* `generation`: controls the level of detail in speech text for the aria-label (as opposed to the walker/explorer. Possible values: eager, mixed, lazy
-subtitle: true, // activates subtitles with speech text. Possible values: true, false
-ruleset: 'mathspeak-default' // ruleset for speech text generation. Possible values: mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
+* `generation`: controls the level of detail in the top-level speech text (as opposed to the walker). 
+* `subtitle`: controls if subtitles containing speech text are shown below the expression.
+* `ruleset`: determines the ruleset used for speech-text generation.
 
 
-#### `Semantic-Complexity.js`, * `Semantic-MathML.js`, `sre_mathjax.js`
+#### `Semantic-Complexity.js`, `Semantic-MathML.js`, `sre_mathjax.js`
 
 These extensions do not expose any settings for a page author.
 
