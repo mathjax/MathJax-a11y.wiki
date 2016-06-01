@@ -2,11 +2,11 @@
 
 The MathJax Accessibility Extensions provide several features for enabling accessible rendering of equations. These come in the form of several [MathJax extensions](http://docs.mathjax.org/en/latest/advanced/extension-writing.html):
 
-* `accessibility-menu.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality.
-* `explorer.js`, an extension that provides speech-text generation as well as exploration and highlighting functionality.
-* `autocollapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens
-* `collapsible.js`, an internal extension that estimates the complexity of an expression and its subexpressions [used by `autocollapse.js` and `explorer.js`]
-* `semantic-enrich.js`, an extension that coordinates between MathJax and `sre_mathjax.js`.
+* `accessibility-menu.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality for asistive features.
+* `explorer.js`, an extension that provides speech-text generation as well as expression exploration and highlighting functionality.
+* `autocollapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens.
+* `collapsible.js`, an extension that adds the ability to collapse expressions based on estimates of the complexity of the expressions and their subexpressions [used by `autocollapse.js` and `explorer.js`].
+* `semantic-enrich.js`, an extension that coordinates between MathJax and `sre.js` to enrich MathJax's internal representations with semantic information about the expressions [used by all the extensions above].
 * `sre.js` (and its components), a custom build of [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/), providing semantic enrichment and speech-text generation.
 
 ### Quick start 
@@ -21,7 +21,7 @@ To load from that repository, you first set a custom configuration path, e.g., b
 </script>
 ```
 
-**before** you load MathJax js.
+**before** you load `MathJax.js` itself.
 
 Then you can add the extensions to your configuration's `extensions` array, e.g.,
 
@@ -34,10 +34,11 @@ MathJax.Hub.Config({
 </script>
 ```
 
-By default, the Accessibility Menu will not load any of the other extensions, but merely extend the menu with options for users to opt-in.
+By default, the Accessibility Menu will not load any of the other extensions, but merely extends the menu with options for users to opt-in to the other extensions.
 
 A page author can activate the sub-extensions by loading them directly or by using the `menuSettings` configuration option, e.g.,
 
+```html
 <script type="text/x-mathjax-config">
 MathJax.Hub.Config({
   // ...your other configuration options...
@@ -49,7 +50,7 @@ MathJax.Hub.Config({
   }
 });
 </script>
-
+```
 
 ### The accessibility extensions and their configuration options.
 
@@ -59,26 +60,26 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
 menuSettings: {
-  'collapse': false, // true, false
+  'collapsible': false,  // true, false
   'autocollapse': false, // true, false
-  'explorer': false // true, false
+  'explorer': false      // true, false
 }
 ```
 
-* `collapsible`: if set to `true`, this loads and/or enables the extension `collapsible.js` (cf. below)
-* `autocollapse`: if set to `true`, this loads and/or enables the extension `autocollapse.js` (cf. below).
-* `explorer`: if set to `true`, this loads and/or enables the extension `Assistive-Explorer.js` (cf. below).
+* `collapsible`: if set to `true`, this loads and enables the extension `collapsible.js` (cf. below)
+* `autocollapse`: if set to `true`, this loads and enables the extension `autocollapse.js` (cf. below).
+* `explorer`: if set to `true`, this loads and enables the extension `Assistive-Explorer.js` (cf. below).
 
 
 #### `explorer.js`
 
 The Explorer extension provides exploration tools for sub-expressions. It is the largest piece of the accessibility extensions.
 
-The extension provides highlighting of sub-expressions, top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly, synchronized highlighting and speech-text generation. 
+The extension provides highlighting of sub-expressions and top-level speech-text generation, as well as an application providing accessible keyboard navigation for sub-expressions with on-the-fly, synchronized highlighting and speech-text generation. 
 
-The highlighting provides highlights on hover or permanently using opacity to represent complexity.
+The highlighting can provide highlights on hover or permanent highlights using opacity to represent complexity.
 
-The top-level speech-text generation adds an aria-label to the outermost element of MathJax's output, providing various length options (so as to provide short summaries).
+The top-level speech-text generation adds an aria-label to the outermost element of MathJax's output.  The menu allows the user to control various length options (so as to provide short summaries).
 
 The application for keyboard navigation allows users to explore sub-expressions simultaneously visually and aurally. The application uses the following keys bindings:
 
@@ -90,31 +91,31 @@ The application for keyboard navigation allows users to explore sub-expressions 
   * When moving down, navigation will start at the left-most sub-expression of the level. 
   * The application plays an aural indicator (earcon) if the user is at the bottom/top level of the tree.
 * <kbd>LEFT</kbd>/<kbd>RIGHT</kbd>: navigate the current level in the sub-expression tree horizontally.
-* <kbd>ENTER</kbd>:  switch collapsed state of the current sub-expression and regenerate speech-text to match (e.g.,, provide summary upon collapsing).
+* <kbd>ENTER</kbd>:  switch collapsed state of the current sub-expression and regenerate speech-text to match (e.g., provide summary upon collapsing).
 * <kbd>SPACE</kbd>: get positional information, i.e., the current level in the sub-expression tree as well as collapsibility/expandability of the current subexpression.
 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
 ```javascript
 Assistive: {
-  walker: 'syntactic', // none, syntactic, semantic
-  highlight: 'none', // none, hover, flame
-  background: 'blue', // blue, red, green, yellow, cyan, magenta, white, black
-  foreground: 'black', // black, white, magenta, cyan, yellow, green, red, blue
-  speech: true, // true, false
-  generation: 'lazy', // eager, mixed, lazy
-  subtitle: true, // true, false
+  walker: 'syntactic',         // none, syntactic, semantic
+  highlight: 'none',           // none, hover, flame
+  background: 'blue',          // blue, red, green, yellow, cyan, magenta, white, black
+  foreground: 'black',         // black, white, magenta, cyan, yellow, green, red, blue
+  speech: true,                // true, false
+  generation: 'lazy',          // eager, mixed, lazy
+  subtitle: true,              // true, false
   ruleset: 'mathspeak-default' // mathspeak-default, mathspeak-brief, mathspeak-sbrief, chromevox-default, chromevox-short, chromevox-alternative
 }
 ```
 
 * `walker`: specifies the rules for the exploration tool. The `semantic` mode tries to group sub-expressions into meaningful parts (e.g., plus and the following summand together).
 * `highlight`: specifies the highlighting of sub-expression complexity. If set to `hover`, hovering the pointer will highlight the sub-expression. If set to `flame`, highlighting will use opacity of the background color to indicate the complexity of a sub-expression.
-* `background`: determines the background color used for highlighting.
+* `background`:  determines the background color used for highlighting.
 * `foreground`:  determines the foreground color used for highlighting.
-* `speech`: controls if speech text is generated.
+* `speech`: controls whether speech text is generated.
 * `generation`: controls the level of detail in the top-level speech text (as opposed to the walker). 
-* `subtitle`: controls if subtitles containing speech text are shown below the expression.
+* `subtitle`: controls whether subtitles containing speech text are shown below the expression.
 * `ruleset`: determines the ruleset used for speech-text generation.
 
 
@@ -133,7 +134,7 @@ autocollapse: {
 
 #### `collapsible.js`
 
-This extension generates a complexity metric (using semantic enrichment, cf. `semantic-enrich.js`); this metric is used for collapsing sub-expressions. 
+This extension generates a complexity metric (using semantic enrichment, cf. `semantic-enrich.js`) and inserts elements that allow the expressions to be collapsed by the user by clicking on the expression based on that metric. 
 
 The extension only offers a configuration option to disable it.
 
@@ -143,9 +144,9 @@ collapsible: {
 }
 ```
 
-#### `semantic-enrich.js`, 
+#### `semantic-enrich.js` 
 
-This extension embeds coordinates the creation and storage of semantic information generated by the enrichment process (cf. `sre.js` below) within the MathJax output for use by the other extensions.
+This extension coordinates the creation and embedding of semantic information generated by the enrichment process (cf. `sre.js` below) within the MathJax output for use by the other extensions.
 
 The extension only offers a configuration option to disable it.
 
@@ -157,7 +158,7 @@ The extension only offers a configuration option to disable it.
 
 #### `sre.js` and its components
 
-The remaining files part of the accessibility extensions contain a custom build of the [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/) which provides semantic analysis of MathML as well as speech-text generation.
+The remaining files part of the accessibility extensions contain a custom build of the [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/), which provides semantic analysis of MathML as well as speech-text generation.
 
 
 ### Important notes on compatibility
