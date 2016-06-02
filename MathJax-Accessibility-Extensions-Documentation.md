@@ -2,7 +2,7 @@
 
 The MathJax Accessibility Extensions provide several features for enabling accessible rendering of equations. These come in the form of several [MathJax extensions](http://docs.mathjax.org/en/latest/advanced/extension-writing.html):
 
-* `accessibility-menu.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality for asistive features.
+* `accessibility-menu.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality for assistive features.
 * `explorer.js`, an extension that provides speech-text generation as well as expression exploration and highlighting functionality.
 * `autocollapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens.
 * `collapsible.js`, an extension that adds the ability to collapse expressions based on estimates of the complexity of the expressions and their subexpressions [used by `autocollapse.js` and `explorer.js`].
@@ -68,7 +68,7 @@ menuSettings: {
 
 * `collapsible`: if set to `true`, this loads and enables the extension `collapsible.js` (cf. below)
 * `autocollapse`: if set to `true`, this loads and enables the extension `autocollapse.js` (cf. below).
-* `explorer`: if set to `true`, this loads and enables the extension `Assistive-Explorer.js` (cf. below).
+* `explorer`: if set to `true`, this loads and enables the extension `explorer.js` (cf. below).
 
 
 #### `explorer.js`
@@ -97,7 +97,7 @@ The application for keyboard navigation allows users to explore sub-expressions 
 Below are the configuration options for the extension set to their defaults (with in-depth explanations in their comments).
 
 ```javascript
-Assistive: {
+explorer: {
   walker: 'syntactic',         // none, syntactic, semantic
   highlight: 'none',           // none, hover, flame
   background: 'blue',          // blue, red, green, yellow, cyan, magenta, white, black
@@ -165,4 +165,4 @@ The remaining files part of the accessibility extensions contain a custom build 
 
 When a user activates the Accessibility Extension's speech generation, the extension will disable the `AssistiveMML` extension (automatically loaded with MathJax v2.6+); otherwise, some screenreaders would read the math twice.
 
-Accordingly, if a page author configures the MathJax Accessibility extension to **always** produce speech text, then they should disable the AssistiveMML extension.
+Accordingly, if a page author configures the MathJax Accessibility extensions to **always** produce speech text, then they should disable the AssistiveMML extension.
