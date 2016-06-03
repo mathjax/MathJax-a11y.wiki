@@ -96,7 +96,7 @@ Some notes on current bugs:
 | Orca | Firefox | Ubuntu 15.10 | 0 | initial full speech string is not voiced |
 | Orca | Web | Ubuntu 15.10 | DNA | [WebKitGTK not fully accessible] |
 | Orca | Chrome(ium) | Ubuntu 15.10 | DNA | [Chrome not accessible] |
-| Dolphin Screenreader | IE11 | Win10 | -1 | [does not seem to support live regions] |
+| Dolphin Screenreader | IE11 | Win10 | -1 | reads arial-labels; does not seem to support live regions, ignores aria-hidden (thus double voicing) |
  
 
 ### Other plans
