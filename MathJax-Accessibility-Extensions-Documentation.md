@@ -45,7 +45,7 @@ MathJax.Hub.Config({
   extensions: ["[Contrib]/accessibility-menu.js"]
   menuSettings: {
     collapsible: true,
-    autocollapse:true,
+    autocollapse: true,
     explorer: true
   }
 });
