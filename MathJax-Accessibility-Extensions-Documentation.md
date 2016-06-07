@@ -4,8 +4,8 @@ The MathJax Accessibility Extensions provide several features for enabling acces
 
 * `accessibility-menu.js`, a lightweight (<1kb zipped) extension to extend the MathJax Menu with opt-in functionality for assistive features.
 * `explorer.js`, an extension that provides speech-text generation as well as expression exploration and highlighting functionality.
-* `autocollapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens.
-* `collapsible.js`, an extension that adds the ability to collapse expressions based on estimates of the complexity of the expressions and their subexpressions [used by `autocollapse.js` and `explorer.js`].
+* `auto-collapse.js`, an extension that provides a responsive rendering mode that collapses subexpressions to fit equations on smaller screens.
+* `collapsible.js`, an extension that adds the ability to collapse expressions based on estimates of the complexity of the expressions and their subexpressions [used by `auto-collapse.js` and `explorer.js`].
 * `semantic-enrich.js`, an extension that coordinates between MathJax and `sre.js` to enrich MathJax's internal representations with semantic information about the expressions [used by all the extensions above].
 * `sre.js` (and its components), a custom build of [speech-rule-engine](https://github.com/zorkow/speech-rule-engine/), providing semantic enrichment and speech-text generation.
 
@@ -67,7 +67,7 @@ menuSettings: {
 ```
 
 * `collapsible`: if set to `true`, this loads and enables the extension `collapsible.js` (cf. below)
-* `autocollapse`: if set to `true`, this loads and enables the extension `autocollapse.js` (cf. below).
+* `autocollapse`: if set to `true`, this loads and enables the extension `auto-collapse.js` (cf. below).
 * `explorer`: if set to `true`, this loads and enables the extension `explorer.js` (cf. below).
 
 
@@ -119,14 +119,14 @@ explorer: {
 * `ruleset`: determines the ruleset used for speech-text generation.
 
 
-#### `autocollapse.js`
+#### `auto-collapse.js`
 
 This extension will automatically collapse sub-expressions to allow the resulting equation to fit in the viewport width and will react to changes in viewport width. It will automatically load `collapsible.js` (see below).
 
 The extension only offers a configuration option to disable it.
 
 ```javascript
-autocollapse: {
+"auto-collapse": {
   disabled: false;
 }
 ```
