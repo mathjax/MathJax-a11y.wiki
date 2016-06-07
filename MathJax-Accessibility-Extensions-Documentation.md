@@ -44,9 +44,9 @@ MathJax.Hub.Config({
   // ...your other configuration options...
   extensions: ["[Contrib]/accessibility-menu.js"]
   menuSettings: {
-    'collapsible': true,
-    'autocollapse':true,
-    'explorer': true
+    collapsible: true,
+    autocollapse:true,
+    explorer: true
   }
 });
 </script>
@@ -60,9 +60,9 @@ This extension has no configuration block of its own but is controlled via the M
 
 ```javascript
 menuSettings: {
-  'collapsible': false,  // true, false
-  'autocollapse': false, // true, false
-  'explorer': false      // true, false
+  collapsible: false,  // true, false
+  autocollapse: false, // true, false
+  explorer: false      // true, false
 }
 ```
 
