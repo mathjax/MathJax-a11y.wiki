@@ -53,11 +53,11 @@ Some notes on current bugs:
 | ------------- | ------- | ----- | ------- | ---- |
 | ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
 | NVDA | Firefox | WinXP | +1 |no bugs |
-| NVDA | Firefox | Win7 | +1 | no bugs |
+| NVDA | Firefox | Win7 | +1 | no bugs, (not a bug: in browse mode reads "application clickable" before the aria-label on each expression) |
 | NVDA | Firefox | Win8.1 | +1 | no bugs |
 | NVDA | Firefox | Win10 | +1 | no bugs |
 | NVDA | Chrome | WinXP | +1 | [requires mode switching] |
-| NVDA | Chrome | Win7 | +1 | [requires mode switching] |
+| NVDA | Chrome | Win7 | +1 | [requires mode switching] (not a bug: in browse mode reads "application" before the aria-label on each expression) |
 | NVDA | Chrome | Win8.1 | +1 | [requires mode switching] |
 | NVDA | Chrome | Win10 | +1 | [requires mode switching] |
 | NVDA | MS Edge | Win10 | DNA | [Edge issues prevent support by NVDA] |
