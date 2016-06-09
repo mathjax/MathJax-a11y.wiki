@@ -53,7 +53,7 @@ Some notes on current bugs:
 | ------------- | ------- | ----- | ------- | ---- |
 | ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
 | NVDA | Firefox | WinXP | +1 |no bugs |
-| NVDA | Firefox | Win7 | +1 | no bugs, (not a bug: in browse mode reads "application clickable" before the aria-label on each expression) |
+| NVDA | Firefox | Win7 | +1 | no bugs, (not a bug: in browse mode reads "application clickable" before the aria-label on each expression; says "space" when space is used to display level/collapsible) |
 | NVDA | Firefox | Win8.1 | +1 | no bugs |
 | NVDA | Firefox | Win10 | +1 | no bugs |
 | NVDA | Chrome | WinXP | +1 | [requires mode switching] |
@@ -80,7 +80,7 @@ Some notes on current bugs:
 | Window Eyes | Chrome | Win8.1 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off |
 | Window Eyes | Chrome | Win7 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off; a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
-| JAWS | Firefox |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | FF |  Win7 | +1 | speaks dashes ("right dash paranthesis"), in browse mode adds "application" after each expression's aria-label, speaks "space" when space is used to display level/collapsible |
 | JAWS | Firefox |  Win10 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
@@ -90,7 +90,6 @@ Some notes on current bugs:
 | JAWS | IE11 |  Win10 | +1 | |
 | JAWS | IE10 |  Win7 | +1 | |
 | JAWS | FF |  Win8.1 | +1 | |
-| JAWS | FF |  Win7 | +1 | no bugs; (not a bug: reads dashes, in browse mode adds "application" after each expression's aria-label |
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
