@@ -81,9 +81,9 @@ Some notes on current bugs:
 | Window Eyes | Chrome | Win7 | 0 | requires manual switch to focus mode to trigger walker; speaks "application landmark ... end applicatin landmark" around aria-label; in walker: makes "pling" at each key press; |
 | JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | FF |  Win7 | +1 | speaks dashes ("right dash paranthesis"), in browse mode adds "application" after each expression's aria-label, speaks "space" when space is used to display level/collapsible |
-| JAWS | Firefox |  Win10 | +1 |voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | +1 | voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | +1 | sometimes voices dashes (plus-or-minus); speaks "shift space" when activating walker, speaks "space" when in application ; |
+| JAWS | Firefox |  Win10 | +1 | speaks some dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP | +1 | speaks some dashes (plus-or-minus)|
+| JAWS | Chrome |  Win7 | +1 | speaks some dashes (plus-or-minus); in browse mode adds "empty application" after each expression's aria-label, speaks "shift space" when activating walker, speaks "space" when in walker, sometimes speaks "blank" for each keypress in walker; |
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
 | JAWS | IE11 |  Win8.1 | +1 | |
