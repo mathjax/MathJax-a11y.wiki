@@ -8,7 +8,7 @@ All latest browsers are support, i.e., IE11, Edge, Firefox, Chrome, Safari.
 
 ### MathJax output options
 
-The explorer works only on CommonHTML, SVG and HTML-CSS output.
+The explorer works with MathJax's CommonHTML, SVG, and HTML-CSS output.
 
 ### Screenreader support (see test results below for details).
 
