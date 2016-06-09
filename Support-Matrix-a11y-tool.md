@@ -81,9 +81,9 @@ Some notes on current bugs:
 | Window Eyes | Chrome | Win7 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off; a system sound ("pling") overlaps with Window Eyes's voicing on each arrow key |
 | JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | FF |  Win7 | +1 | speaks dashes ("right dash paranthesis"), in browse mode adds "application" after each expression's aria-label, speaks "space" when space is used to display level/collapsible |
-| JAWS | Firefox |  Win10 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
+| JAWS | Firefox |  Win10 | +1 |voices dashes (plus-or-minus)|
+| JAWS | Chrome |  WinXP | +1 | voices dashes (plus-or-minus)|
+| JAWS | Chrome |  Win7 | +1 | sometimes voices dashes (plus-or-minus); speaks "shift space" when activating walker, speaks "space" when in application ; |
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
 | JAWS | IE11 |  Win8.1 | +1 | |
