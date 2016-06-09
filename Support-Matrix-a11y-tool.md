@@ -93,10 +93,10 @@ Some notes on current bugs:
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
-| Orca | Firefox | Ubuntu 15.10 | 0 | initial full speech string is not voiced |
+| Orca | Firefox | Ubuntu 15.10 | 0 | does not voice aria-labels and ignores aria-hidden (thus reading character in visual output; will sometime add "clickable" after those characters)  |
 | Orca | Web | Ubuntu 15.10 | DNA | [WebKitGTK not fully accessible] |
 | Orca | Chrome(ium) | Ubuntu 15.10 | DNA | [Chrome not accessible] |
-| Dolphin Screenreader | IE11 | Win10 | -1 | reads arial-labels; does not seem to support live regions, ignores aria-hidden (thus double voicing) |
+| Dolphin Screenreader | IE11 | Win10 | -1 | reads arial-labels; does not seem to support live regions, ignores aria-hidden (thus speaks characters in the visual output) |
  
 
 ### Other plans
