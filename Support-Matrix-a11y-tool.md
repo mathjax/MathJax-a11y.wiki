@@ -86,10 +86,11 @@ Some notes on current bugs:
 | JAWS | Chrome |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
 | JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
-| JAWS | IE11 |  Win8.1 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
-| JAWS | IE11 |  Win10 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]|
-| JAWS | IE10 |  Win7 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
-| JAWS | FF |  Win8.1 | +1 | [reads raw MathML from AsssitiveMML when focusing on expression] |
+| JAWS | IE11 |  Win8.1 | +1 | |
+| JAWS | IE11 |  Win10 | +1 | |
+| JAWS | IE10 |  Win7 | +1 | |
+| JAWS | FF |  Win8.1 | +1 | |
+| JAWS | FF |  Win7 | +1 | no bugs; (not a bug: reads dashes, in browse mode adds "application" after each expression's aria-label |
 | JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
 | JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
 | JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
