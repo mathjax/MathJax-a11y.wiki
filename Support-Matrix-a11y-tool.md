@@ -4,7 +4,7 @@
 
 ### Browser support 
 
-All latest browsers are support, i.e., IE11, Edge, Firefox Chrome, Safari.
+All latest browsers are support, i.e., IE11, Edge, Firefox, Chrome, Safari.
 
 ### MathJax output options
 
