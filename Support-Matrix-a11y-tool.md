@@ -78,7 +78,7 @@ Some notes on current bugs:
 | Window Eyes (9.1) | Chrome | WinXP | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works, WE seems to voice but to get cut-off | 
 | Window Eyes | Chrome | Win10 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works, WE seems to voice but to get cut-off |
 | Window Eyes | Chrome | Win8.1 | -1 | [#55](https://github.com/mathjax/MathJax-RespEq/issues/55): walker works well, WE seems to voice but to get cut-off |
-| Window Eyes | Chrome | Win7 | -1 | bugs: in browse mode, speaks aria-lables of inline math (but can get tripped up sometimes and ignore aria-hidden), skips over display math entirely; in walker: adds pling to each key press; |
+| Window Eyes | Chrome | Win7 | -1 | bugs: in browse mode, speaks aria-lables of inline math (but can get tripped up sometimes and ignore aria-hidden), skips over display math entirely; requires manual switch to focus mode to trigger walker; in walker: makes "pling" at each key press; |
 | JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
 | JAWS | FF |  Win7 | +1 | speaks dashes ("right dash paranthesis"), in browse mode adds "application" after each expression's aria-label, speaks "space" when space is used to display level/collapsible |
 | JAWS | Firefox |  Win10 | +1 |voices dashes (plus-or-minus)|
