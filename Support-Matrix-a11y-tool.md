@@ -51,7 +51,7 @@ Some notes on current bugs:
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
 | ------------- | ------- | ----- | ------- | ---- |
-| ChromeVox    | Chrome | any | +1 |if navigating too quickly, ChromeVox might read "d i v" instead of the live region's text (the region is on a `<div>`). |
+| ChromeVox    | Chrome | any | +1 | notes: if navigating too quickly, ChromeVox might read "d i v" instead of the speech text (the aria live region is on a `<div>` ). |
 | NVDA | Firefox | WinXP | +1 |no bugs |
 | NVDA | Firefox | Win7 | +1 | no bugs, (not a bug: in browse mode reads "application clickable" before the aria-label on each expression; says "space" when space is used to display level/collapsible) |
 | NVDA | Firefox | Win8.1 | +1 | no bugs |
