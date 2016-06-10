@@ -287,6 +287,10 @@ Screenreaders
 * ChromeVox: everything is just very nice.
   * Would love to be able to test ChromeVox Next on ChromeOS.
 
+* Talkback:
+  * Chrome/FF: labels seem to work in general but they both throw off navigate-by-swipe. Continuous reading (using shake) works. 
+  * But like iOS we lack UI to allow user switching.
+
 ### Bugs
 
 * FF Win7 HTML-CSS: highlight does not cover integral (display block).
