@@ -288,7 +288,8 @@ Screenreaders
   * Would love to be able to test ChromeVox Next on ChromeOS.
 
 * Talkback:
-  * Chrome/FF: labels seem to work in general but they both throw off navigate-by-swipe. Continuous reading (using shake) works. 
+  * Chrome: labels seem to work in general but they both throw off navigate-by-swipe. Continuous reading (using shake) works. 
+  * FF: same as above but even continuous reading gets stuck at first equation.
   * But like iOS we lack UI to allow user switching.
 
 ### Bugs
