@@ -51,7 +51,7 @@ Since some browser+screenreader combinations do not detect applications correctl
 
 Other useful tricks.
 
-JAWS has a feature [Move to (Previous) Clickable Element](http://doccenter.freedomscientific.com/doccenter/archives/training/jawskeystrokes.htm) which should allow users to jump (back) to the math just read out by browse/virtual mode and start the walker.
+JAWS has a feature [Move to (Previous) Clickable Element](http://doccenter.freedomscientific.com/doccenter/archives/training/jawskeystrokes.htm) which should allow users to jump (back) to the math just read out by browse/virtual mode and start the walker. However, it often does not detect clickable elements (i.e., the MathJax menu) and does not have a feature for to move to previous application).
 
 ### Results.
 
