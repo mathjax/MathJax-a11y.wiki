@@ -223,6 +223,7 @@ Verbosity settings of screenreaders might change how elements are announced or l
             <td>Window Eyes</td>
             <td>MS Edge</td>
             <td>Win10</td>
+            <td>DNA</td>
             <td>Issues in Edge prevent basic support by WindowEyes.</td>
         </tr>
         <tr>
