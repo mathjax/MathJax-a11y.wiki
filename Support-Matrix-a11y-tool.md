@@ -203,7 +203,7 @@ Verbosity settings of screenreaders might change how elements are announced or l
             <td>Chrome</td>
             <td>Android 6</td>
             <td>+1</td>
-            <tr>In "read all" mode (shake), TalkBack speaks "application" after the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</tr>
+            <td>In "read all" mode (shake), TalkBack speaks "application" after the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</td>
         </tr>
         <tr>
             <td>Window Eyes</td>
