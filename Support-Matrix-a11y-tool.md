@@ -1,6 +1,4 @@
-## Features for screenreader users
-
-## Support 
+## Support
 
 Our test results for the accessibility extensions vary significantly, depending on the combinations of browser, OS, and screenreaders. While we cannot claim universal support for any combination the extensions should provide good results when only 1 or 2 out of 3 requirements are fixed.
 
@@ -16,14 +14,14 @@ Basic voicing (via aria-labels) should work using Apple VoiceOver and Android Ta
 
 We have successfully tested the supported browsers on various OS versions with the following screenreaders
 
-* NVDA (Win XP, 7, 8, 10)
-* JAWS (Win 7, 8, 10)
-* WindowEyes (Win 7, 8, 10)
-* ChromeVox (any)
-* VoiceOver (OS 10.10)
-* ORCA (Ubuntu 16.04)
+* NVDA 2016.2 (Win XP, 7, 8, 10)
+* JAWS 17 (Win 7, 8, 10)
+* WindowEyes 9.4 (Win 7, 8, 10)
+* ChromeVox 50 (any)
+* VoiceOver (OS 10.10, iOS 9.1)
+* ORCA 3.18.2 (Ubuntu 16.04)
 
-Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were tested but could not be supported due to support for ARIA labels and/or applications.
+Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were tested but could not be supported due to lack of support for ARIA labels and/or applications.
 
 ### MathJax output support
 
@@ -112,15 +110,13 @@ In this situation, a user will have to manually switch from Browse mode to Focus
 | Dolphin Screenreader | IE11 | Win10 | -1 | reads arial-labels; does not seem to support live regions, ignores aria-hidden (thus speaks characters in the visual output) |
 
 
-## Demo 
-* A demo for testing individual equations is available at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
-* A content demo is available at http://mathjax.github.io/MathJax-RespEq/examples/Struik-speech.html
-  * This demo generates speech in aria-labels and adds the optional exploration tool to every equation
-  * note: this might take 30-60 seconds to fully render right now. An aria live region will be used to annouce completion to AT.
+### Demos
 
-## Videos
+* A demo for testing individual equations is available at https://mathjax.github.io/MathJax-RespEq/Semantics-Lab/walker/. 
+* A demonstration with real-world content is available at http://mathjax.github.io/MathJax-RespEq/examples/Struik-speech.html; note that the input was not optimized and contains common authoring mistakes not all of which can be compensated.
+
+### Videos
 
 We have been creating short videos to demonstrate how the accessibility tool works on various combinations of browsers, operating system, and screenreaders. 
 
 The videos can be found at https://www.youtube.com/playlist?list=PL1ATLkPgTEBoIBkY6Ee9rdgAJaJtISOE8.
-
