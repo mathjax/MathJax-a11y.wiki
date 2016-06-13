@@ -88,6 +88,7 @@ Verbosity settings of screenreaders might change how elements are announced or l
 
 
 ### Summary of test results
+
 <table>
     <thead>
         <tr>
@@ -130,6 +131,7 @@ Verbosity settings of screenreaders might change how elements are announced or l
         <tr>
             <td>NVDA</td>
             <td>IE 10/11</td>
+            <td>Win 7/8/10</td>
             <td>+0</td>
             <td>In browse mode speaks "application" before the ARIA label on each expression. Difficult to continue in browse mode after using Explorer.</td>
         </tr>
@@ -173,21 +175,21 @@ Verbosity settings of screenreaders might change how elements are announced or l
             <td>Safari</td>
             <td>OSX 10.10</td>
             <td>+1</td>
-            <tr>Using "read next" mode (<kbd>CTRL+OPTION+ARROW</kbd>), speaks "application" before the ARIA label on each expression. Using "read all page" (<kbd>CTRL+OPTION+A</kbd>), VoiceOver speaks "application 0 items" instead of ARIA labels. Start Explorer tool <kbd>SHIFT+SPACE</kbd>  and pass navigation keystrokes through using <kbd>CTRL+SHIFT+CMD+ARROW</kbd>. After exiting the Explorer with <kbd>ESC</kbd>, continue using "read next" mode.</tr>
+            <td>Using "read next" mode (<kbd>CTRL+OPTION+ARROW</kbd>), speaks "application" before the ARIA label on each expression. Using "read all page" (<kbd>CTRL+OPTION+A</kbd>), VoiceOver speaks "application 0 items" instead of ARIA labels. Start Explorer tool <kbd>SHIFT+SPACE</kbd>  and pass navigation keystrokes through using <kbd>CTRL+SHIFT+CMD+ARROW</kbd>. After exiting the Explorer with <kbd>ESC</kbd>, continue using "read next" mode.</td>
         </tr>
         <tr>
             <td>VoiceOver</td>
             <td>Safari</td>
             <td>iOS 9.1</td>
             <td>+1</td>
-            <tr>In "read all" mode (two finger swipe up), VoiceOver speaks "math ... application landmark" around the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</tr>
+            <td>In "read all" mode (two finger swipe up), VoiceOver speaks "math ... application landmark" around the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</td>
         </tr>
         <tr>
             <td>VoiceOver</td>
             <td>Chrome</td>
             <td>OSX</td>
             <td>+1</td>
-            <tr>In "read all" mode, VoiceOver speaks "application ... 0 items" around the ARIA label on each expression and might stop at an equation. Otherwise, like Safari.</tr>
+            <td>In "read all" mode, VoiceOver speaks "application ... 0 items" around the ARIA label on each expression and might stop at an equation. Otherwise, like Safari.</td>
         </tr>
         <tr>
             <td>VoiceOver</td>
@@ -253,6 +255,7 @@ Verbosity settings of screenreaders might change how elements are announced or l
         </tr>
     </tbody>
 </table>
+
 
 ### Demos
 
