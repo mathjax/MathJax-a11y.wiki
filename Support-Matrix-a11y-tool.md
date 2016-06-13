@@ -4,14 +4,14 @@ Our test results for the accessibility extensions vary significantly, depending 
 
 ### Browser support 
 
-All latest browsers are supported, i.e., 
+Support is focused on the currently maintained browsers, i.e., 
 
-* IE10+ and Edge
-* Firefox
+* IE 10+ and Edge
 * Chrome
 * Safari
+* Firefox
 
-Except for IE, older versions should work as well. Due to severe browser bugs, we cannot support IE9 and below.
+Except for IE, older versions should work as well. Due to severe browser bugs, we cannot support IE 9 and below.
 
 ### Mobile support
 
@@ -30,6 +30,14 @@ We have tested the supported browsers on various OS versions with the following 
 * ORCA 3.18.2 (Ubuntu 16.04)
 
 Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were tested but could not be supported due to lack of support for ARIA labels and/or applications.
+
+### Missing and excessive voicing
+
+Verbosity settings of screenreaders might change how elements are announced or labels are spoken.
+
+* WindowEyes offers a configuration option for voicing common mathematical symbols (+, - etc); it is disabled by default.
+* Some screenreaders will voice (some) unexpected dashes, e.g., speaking "left-parenthesis" as "left dash paranthesis".
+
 
 ### MathJax output support
 
