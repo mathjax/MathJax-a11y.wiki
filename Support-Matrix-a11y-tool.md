@@ -4,7 +4,14 @@ Our test results for the accessibility extensions vary significantly, depending 
 
 ### Browser support 
 
-All latest browsers are supported, i.e., IE10+, Edge, Firefox, Chrome, Safari. Except for IE, older versions should work as well. Due to severe browser bugs, we cannot support IE9 and below.
+All latest browsers are supported, i.e., 
+
+* IE10+ and Edge
+* Firefox
+* Chrome
+* Safari
+
+Except for IE, older versions should work as well. Due to severe browser bugs, we cannot support IE9 and below.
 
 ### Mobile support
 
@@ -12,13 +19,14 @@ Basic voicing (via aria-labels) should work using Apple VoiceOver and Android Ta
 
 ### Screenreader support
 
-We have successfully tested the supported browsers on various OS versions with the following screenreaders
+We have tested the supported browsers on various OS versions with the following screenreaders
 
 * NVDA 2016.2 (Win XP, 7, 8, 10)
 * JAWS 17 (Win 7, 8, 10)
 * WindowEyes 9.4 (Win 7, 8, 10)
 * ChromeVox 50 (any)
 * VoiceOver (OS 10.10, iOS 9.1)
+* TalkBack (Android Marshmallow)
 * ORCA 3.18.2 (Ubuntu 16.04)
 
 Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were tested but could not be supported due to lack of support for ARIA labels and/or applications.
@@ -26,7 +34,6 @@ Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were teste
 ### MathJax output support
 
 While the extensions generally work with any MathJax setup, the explorer only works with MathJax's CommonHTML, SVG, and HTML-CSS output.
-
 
 ## Using the explorer
 
@@ -56,6 +63,16 @@ In this situation, a user will have to manually switch from Browse mode to Focus
 * ChromeVox requires no extra switching
 * ORCA: <kbd>ORCA+A</kbd> (default: <kbd>INS</kbd>)
 
+
+A key UX problem is to combine the browse mode experience with the Explorer tool.
+
+Readers the screenreader to generate some output while reading the page in browse mode; ARIA labels work reliably here. 
+
+But, e.g., when encountering a very long and complex equation, readers want to switch from browse mode to the Explorer tool to explore in detail. For this, readers need to put the relevant equation into focus so they can start the Explorer tool; usually this would be when the screenreader in browse mode reads (or has just read) the label of an equation.
+
+If the screenreader tracks the tabindex while in browse mode, then <kbd>TAB</kbd>/<kbd>SHIFT+TAB</kbd> might enable this; the screenreader may also have specialized features for this behavior.
+
+The second challenge occurs when exiting the Explorer tool. Readers want to continue in browse mode, in particular find themselves where they left off. In some AT+browser+OS combinations, manually switching to browse mode works, but oftentimes there are complications and too often browse mode and tabindex are not kept in sync.
 
 ## Summary of test results
 
