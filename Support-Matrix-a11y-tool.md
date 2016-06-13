@@ -19,7 +19,7 @@ Basic voicing (via aria-labels) should work using Apple VoiceOver and Android Ta
 
 ### Screenreader support
 
-We have tested the supported browsers on various OS versions with the following screenreaders
+We have tested the following screenreaders with the supported browsers on various OS versions.
 
 * NVDA 2016.2 (Win XP, 7, 8, 10)
 * JAWS 17 (Win 7, 8, 10)
@@ -27,17 +27,12 @@ We have tested the supported browsers on various OS versions with the following 
 * ChromeVox 50 (any)
 * VoiceOver (OS 10.10, iOS 9.1)
 * TalkBack (Android Marshmallow)
-* ORCA 3.18.2 (Ubuntu 16.04)
+* [ORCA (3.18, Ubuntu 16.04)]
+* [Dolphin Screenreader (Windows 10)]
 
-Other screenreaders and assistive technologies (e.g., Dolphin, Claro) were tested but could not be supported due to lack of support for ARIA labels and/or applications.
+Not all combinations of screenreader and browser are usable but for each one (except ORCA and Dolphin) should find some combination that works.
 
-### Missing and excessive voicing
-
-Verbosity settings of screenreaders might change how elements are announced or labels are spoken.
-
-* WindowEyes offers a configuration option for voicing common mathematical symbols (+, - etc); it is disabled by default.
-* Some screenreaders will voice (some) unexpected dashes, e.g., speaking "left-parenthesis" as "left dash paranthesis".
-
+Other screenreaders and/or assistive technologies were tested but failed due to lack of support for ARIA labels and/or applications.
 
 ### MathJax output support
 
@@ -84,7 +79,15 @@ The second challenge occurs when exiting the Explorer tool. Readers want to cont
 
 We continue to work on improving this interaction to enable a better user experience for everyone.
 
-## Summary of test results
+### Missing and excessive voicing
+
+Verbosity settings of screenreaders might change how elements are announced or labels are spoken.
+
+* WindowEyes offers a configuration option for voicing common mathematical symbols (+, - etc); it is disabled by default.
+* Some screenreaders will voice (some) unexpected dashes, e.g., speaking "left-parenthesis" as "left dash paranthesis".
+
+
+### Summary of test results
 
 
 | Screenreader  | Browser |   OS  | Usable? | Bugs |
