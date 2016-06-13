@@ -70,6 +70,7 @@ menuSettings: {
 * `autocollapse`: if set to `true`, this loads and enables the extension `auto-collapse.js` (cf. below).
 * `explorer`: if set to `true`, this loads and enables the extension `explorer.js` (cf. below).
 
+Note that all of these extensions will trigger a re-rendering of the output as the underlying MathML will be modified to reflect the semantic analysis. This can lead to small changes in visual rendering such as properly matching fence sizes.
 
 #### `explorer.js`
 
