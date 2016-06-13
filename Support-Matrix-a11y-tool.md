@@ -89,55 +89,157 @@ Verbosity settings of screenreaders might change how elements are announced or l
 
 ### Summary of test results
 
-
-| Screenreader  | Browser |   OS  | Usable? | Bugs |
-| ------------- | ------- | ----- | ------- | ---- |
-| ChromeVox    | Chrome | any | +1 | notes: if navigating too quickly, ChromeVox might read "d i v" instead of the speech text (the aria live region is on a `<div>` ). |
-| NVDA | Firefox | WinXP | +1 |no bugs |
-| NVDA | Firefox | Win7 | +1 | no bugs, (not a bug: in browse mode reads "application clickable" before the aria-label on each expression; says "space" when space is used to display level/collapsible) |
-| NVDA | Firefox | Win8.1 | +1 | no bugs |
-| NVDA | Firefox | Win10 | +1 | no bugs |
-| NVDA | Chrome | WinXP | +1 | [requires mode switching] |
-| NVDA | Chrome | Win7 | +1 | [requires mode switching] (not a bug: in browse mode reads "application" before the aria-label on each expression) |
-| NVDA | Chrome | Win8.1 | +1 | [requires mode switching] |
-| NVDA | Chrome | Win10 | +1 | [requires mode switching] |
-| NVDA | MS Edge | Win10 | DNA | [Edge issues prevent support by NVDA] |
-| NVDA | IE11 | Win10 | +1 | [requires mode switching] |
-| NVDA | IE11 | Win8.1 | +1 | no bugs |
-| NVDA | IE10 | Win7 | +1 | no bugs |
-| VoiceOver | Safari | OSX | +1 | Fences highlighting bug, https://github.com/zorkow/speech-rule-engine/issues/29 |
-| VoiceOver | Chrome | OSX | +1 | no bugs |
-| VoiceOver | Firefox | OSX | DNA | [FF not exposing live regions yet](https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/) |
-| Window Eyes (9.1) | Firefox | WinXP | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | Firefox | Win7 | -1 | ignores aria-hidden (thus speaks chars from visual rendering in addition to label); other: speaks some dashes (plus-or-minus), adds "application landmark ... end application landmark" to each expression |
-| Window Eyes | Firefox | Win8.1 | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | Firefox | Win10 | +1  |voices dashes (plus-or-minus) |
-| Window Eyes | IE 10 | Win7 | +1 | no bugs |
-| Window Eyes | IE 11 | Win8.1 | +1 | voices dashes (plus-or-minus) |
-| Window Eyes | IE 11 | Win10 | +1 | no bugs |
-| Window Eyes | MS Edge | Win10 | +1 | no bugs |
-| Window Eyes (9.1) | Chrome | WinXP | -1 | | 
-| Window Eyes | Chrome | Win10 | -1 | |
-| Window Eyes | Chrome | Win8.1 | -1 |  |
-| Window Eyes | Chrome | Win7 | 0 | requires manual switch to focus mode to trigger walker; speaks "application landmark ... end applicatin landmark" around aria-label; in walker: makes "pling" at each key press; |
-| JAWS | Firefox |  WinXP | +1 | [reads raw MathML from AsssitiveMML when focusing on expression]; voices dashes (plus-or-minus)|
-| JAWS | FF |  Win7 | +1 | speaks dashes ("right dash paranthesis"), in browse mode adds "application" after each expression's aria-label, speaks "space" when space is used to display level/collapsible |
-| JAWS | Firefox |  Win10 | +1 | speaks some dashes (plus-or-minus)|
-| JAWS | Chrome |  WinXP | +1 | speaks some dashes (plus-or-minus)|
-| JAWS | Chrome |  Win7 | +1 | speaks some dashes (plus-or-minus); in browse mode adds "empty application" after each expression's aria-label, speaks "shift space" when activating walker, speaks "space" when in walker, sometimes speaks "blank" for each keypress in walker; |
-| JAWS | Chrome |  Win10 | +1 | voices dashes (plus-or-minus)|
-| JAWS | MS Edge |  Win10 | DNA | [Edge issues prevent MathML support by JAWS]|
-| JAWS | IE11 |  Win8.1 | +1 | |
-| JAWS | IE11 |  Win10 | +1 | |
-| JAWS | IE10 |  Win7 | +1 | |
-| JAWS | FF |  Win8.1 | +1 | |
-| JAWS | Chrome |  Win8.1 | +1 | "blank" precedes speech output; reads raw MathML from AsssitiveMML when focusing on expression|
-| JAWS 13 | Chrome |  Win7 | +1 | voices dashes (plus-or-minus) |
-| JAWS 13 | Firefox |  Win7 | +1 | voices dashes (plus-or-minus) |
-| Orca | Firefox | Ubuntu 15.10 | 0 | does not voice aria-labels and ignores aria-hidden (thus reading character in visual output; will sometime add "clickable" after those characters)  |
-| Orca | Web | Ubuntu 15.10 | DNA | [WebKitGTK not fully accessible] |
-| Orca | Chrome(ium) | Ubuntu 15.10 | DNA | [Chrome not accessible] |
-| Dolphin Screenreader | IE11 | Win10 | -1 | reads arial-labels; does not seem to support live regions, ignores aria-hidden (thus speaks characters in the visual output) |
+<table>
+    <thead>
+        <tr>
+            <th>Screenreader</th>
+            <th>Browser</th>
+            <th>OS</th>
+            <th>Usability</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>ChromeVox</td>
+            <td>Chrome</td>
+            <td>any</td>
+            <td>+1</td>
+            <td>Occasionally: when exploring very quickly, ChromeVox might read "d i v" instead of the speech text (the aria live region is on a <code>&lt;div&gt;</code>).</td>
+        </tr>
+        <tr>
+            <td>NVDA</td>
+            <td>Firefox</td>
+            <td>Win XP/7/8/10</td>
+            <td>+1</td>
+            <td>In browse mode, speaks "application clickable" before the ARIA label on each expression. In Explorer tool, speaks "space" when <kbd>SPACE</kbd> is pressed. Difficult to continue in browse mode after using Explorer.</td>
+        </tr>
+        <tr>
+            <td>NVDA</td>
+            <td>Chrome</td>
+            <td>Win XP/7/8/10</td>
+            <td>+1</td>
+            <td>In browse mode speaks "application" before the ARIA label on each expression. Requires manual switch to Focus mode. In Explorer tool, speaks "space" when <kbd>SPACE</kbd> is pressed. Difficult to continue in browse mode after using Explorer. Occasionally requires refreshing of virtual buffer to register all labels.</td>
+        </tr>
+        <tr>
+            <td>NVDA</td>
+            <td>Edge</td>
+            <td>Win10</td>
+            <td>DNA</td>
+            <td>Issues in Edge prevent basic support by NVDA.</td>
+        </tr>
+        <tr>
+            <td>NVDA</td>
+            <td>IE 10/11</td>
+            <td>+1</td>
+            <td>In browse mode speaks "application" before the ARIA label on each expression. Difficult to continue in browse mode after using Explorer.</td>
+        </tr>
+        <tr>
+            <td>JAWS</td>
+            <td>Firefox</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode speaks "empty application" after the ARIA label on each expression. Requires cycling Browse/Focus mode to continue in browse mode after using Explorer. Occassionally, tabbing stops working. voices dashes (plus-or-minus)</td>
+        </tr>
+        <tr>
+            <td>JAWS</td>
+            <td>Chrome</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode speaks "empty application" after the ARIA label on each expression. Requires manual switch to Focus mode. In Explorer tool, speaks "space" when <kbd>SPACE</kbd> is pressed. Difficult to continue in browse mode after using Explorer. Might require refreshing of virtual buffer to register all labels.</td>
+        </tr>
+        <tr>
+            <td>JAWS</td>
+            <td>MS Edge</td>
+            <td>Win10</td>
+            <td>DNA</td>
+            <td>Issues in Edge prevent basic support by JAWS.</td>
+        </tr>
+        <tr>
+            <td>JAWS</td>
+            <td>IE 11</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode, JAWS's custom math hack (targeted at MathJax output) overrides the ARIA label on each equation; unfortunately, JAWS does not support the MathML constructs generated by the accessibility extensions, leading to broken speech output. For the Explorer tool, JAWS requires manual switch to Focus mode. While  exploring, speaks "blank" before each step.</td>
+        </tr>
+        <tr>
+            <td>JAWS</td>
+            <td>IE 10</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode, JAWS stops at each equation, then needs two additional steps (of repetitions of the equation) to move passed it; after the ARIA label on each expression, JAWS speaks "empty application" after first and "application end" after third repetition. JAWS does not detect the ARIA live-region of the Explorer tool. Requires cycling Browse/Focus mode to continue in browse mode after using Explorer.</td>
+        </tr>
+        <tr>
+            <td>VoiceOver</td>
+            <td>Safari</td>
+            <td>OSX 10.10</td>
+            <tr>Using "read next" mode (<kbd>CTRL+OPTION+ARROW</kbd>), speaks "application" before the ARIA label on each expression. Using "read all page" (<kbd>CTRL+OPTION+A</kbd>), VoiceOver speaks "application 0 items" instead of ARIA labels. Start Explorer tool <kbd>SHIFT+SPACE</kbd>  and pass navigation keystrokes through using <kbd>CTRL+SHIFT+CMD+ARROW</kbd>. After exiting the Explorer with <kbd>ESC</kbd>, continue using "read next" mode.</tr>
+        </tr>
+        <tr>
+            <td>VoiceOver</td>
+            <td>Safari</td>
+            <td>iOS 9.1</td>
+            <tr>In "read all" mode (two finger swipe up), VoiceOver speaks "math ... application landmark" around the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</tr>
+        </tr>
+        <tr>
+            <td>VoiceOver</td>
+            <td>Chrome</td>
+            <td>OSX</td>
+            <tr>In "read all" mode, VoiceOver speaks "application ... 0 items" around the ARIA label on each expression and might stop at an equation. Otherwise, like Safari.</tr>
+        </tr>
+        <tr>
+            <td>VoiceOver</td>
+            <td>Firefox</td>
+            <td>OSX</td>
+            <td>DNA</td>
+            <td>VoiceOver skips the ARIA labels. Firefox does not expose ARIA live regions on Firefox, cf. <a href="https://www.marcozehe.de/2015/08/25/improvements-in-accessibility-for-mac-os-x-in-firefox-41/">Marco Zehe's article</a>.</td>
+        </tr>
+        <tr>
+            <td>Talkback</td>
+            <td>Chrome</td>
+            <td>Android 6</td>
+            <tr>In "read all" mode (shake), TalkBack speaks "application" after the ARIA label on each expression. In "read-next" mode (swipe left/right), might jump back to a preceding element after reading the ARIA label on each expression. Explorer is not supported on mobile.</tr>
+        </tr>
+        <tr>
+            <td>Window Eyes</td>
+            <td>Firefox</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode speaks "application landmark ... end application landmark" around the ARIA label on each expression. Ignores `aria-hidden` and thus speaks characters from visual output (before "end application landmark"). When leaving Explorer tool, requires manual switch back to Browse mode and will repeat current equation. Occassionally, will get stuck on a focused equation. Occassionally, will stop accessing the tab order.</td>
+        </tr>
+        <tr>
+            <td>Window Eyes (9.1)</td>
+            <td>Chrome</td>
+            <td>Win 7/8/10</td>
+            <td>In browse mode speaks "application landmark ... end application landmark" around the ARIA label on each expression. Requires manual switch to Focus Mode. When leaving Explorer tool, requires manual switch back to Browse mode, and speaks "end application landmark". Occassionally, will jump to previous text segment when switching on Browse Mode. Occassionally, will drop all equations from tab order.</td>
+        </tr>
+        <tr>
+            <td>Window Eyes</td>
+            <td>MS Edge</td>
+            <td>Win10</td>
+            <td>Issues in Edge prevent basic support by WindowEyes.</td>
+        </tr>
+        <tr>
+            <td>Window Eyes</td>
+            <td>IE 11</td>
+            <td>Win 7, 8, 10</td>
+            <td>In browse mode speaks "application landmark ... end application landmark" around the ARIA label on each expression. Ignores `aria-hidden` and thus speaks characters from visual output (before "end application landmark"). When leaving Explorer tool, requires manual switch back to Browse mode, and speaks "end application landmark". Occassionally, will jump to previous text segment when switching on Browse Mode. Occassionally, will drop all equations from tab order.</td>
+        </tr>
+        <tr>
+            <td>Window Eyes</td>
+            <td>IE 10</td>
+            <td>Win 7, 8</td>
+            <td>In browse mode does not speak the ARIA label on each expression. Requires manual switch to Focus Mode. When leaving Explorer tool, requires manual switch back to Browse mode.</td>
+        </tr>
+        <tr>
+            <td>Orca</td>
+            <td>Firefox</td>
+            <td>Ubuntu 16.04</td>
+            <td>Does not voice ARIA labels on any equation and ignores `aria-hidden` attribute (thus reading characters from the visual output); occasionally adds "clickable" after each of those characters). For Explorer tool, requires manual switch to Focus Mode; frequently gets stuck while exploring.</td>
+        </tr>
+        <tr>
+            <td>Dolphin Screenreader</td>
+            <td>IE11</td>
+            <td>Win10</td>
+            <td>Speaks ARIA labels on each equation; does not seem to support ARIA live regions, ignores aria-hidden (thus speaks characters in the visual output)</td>
+        </tr>
+    </tbody>
+</table>
 
 
 ### Demos
