@@ -1,1 +1,1 @@
-For our documentation, please see https://github.com/mathjax/MathJax-a11y/tree/master/docs.
+The [documentation](https://github.com/mathjax/MathJax-a11y/tree/master/docs) is stored in the repository.
