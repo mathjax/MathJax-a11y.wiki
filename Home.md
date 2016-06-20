@@ -1,1 +1,1 @@
-Welcome to the MathJax-RespEq wiki!
+The [documentation](https://github.com/mathjax/MathJax-a11y/blob/master/docs/README.md) is stored in the repository.
